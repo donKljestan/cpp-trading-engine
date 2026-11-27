@@ -2,12 +2,21 @@
 # Runs the analyses that need the raw capture, one day at a time, into one results file.
 # The tools read the .mdlog.gz files directly, so nothing is expanded to disk.
 #
-#   deploy/perday.sh [output.txt]   (default: perday.txt in the repository root)
+# A day reaches the results file only once it is complete, followed by a "done" line,
+# so an interrupted run loses at most the day in progress. --resume carries on from there.
+#
+#   deploy/perday.sh [--resume] [output.txt]   (default: perday.txt in the repository root)
 
 set -uo pipefail
 
 # Files sort chronologically only if names compare bytewise.
 export LC_ALL=C
+
+RESUME=0
+if [[ "${1:-}" == "--resume" ]]; then
+    RESUME=1
+    shift
+fi
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO="${LLT_REPO:-$(dirname "$SCRIPT_DIR")}"
@@ -32,13 +41,22 @@ if [[ "${#days[@]}" -eq 0 ]]; then
     exit 1
 fi
 
-{
-    echo "per-day analysis of $DATA"
-    echo "generated $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
-    echo "${#days[@]} days, cancel per trade $CANCEL_PER_TRADE, buffer $BUFFER_BPS bps"
-} | tee "$OUT"
+if [[ "$RESUME" -eq 1 && -s "$OUT" ]]; then
+    echo "resuming $(date -u '+%Y-%m-%d %H:%M:%S UTC'): $(grep -c '^done ' "$OUT") of ${#days[@]} days already done" |
+        tee -a "$OUT"
+else
+    {
+        echo "per-day analysis of $DATA"
+        echo "generated $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+        echo "${#days[@]} days, cancel per trade $CANCEL_PER_TRADE, buffer $BUFFER_BPS bps"
+    } | tee "$OUT"
+fi
 
 for day in "${days[@]}"; do
+    if [[ "$RESUME" -eq 1 ]] && grep -qx "done $day" "$OUT"; then
+        continue
+    fi
+
     files=("$DATA"/md-"$day"-*.mdlog*)
 
     {
@@ -61,7 +79,10 @@ for day in "${days[@]}"; do
         "$BACKTEST" "${files[@]}" --all \
             --cancel-per-trade "$CANCEL_PER_TRADE" --buffer-bps "$BUFFER_BPS"
         "$QUEUE_PROBE" "${files[@]}"
-    } 2>&1 | tee -a "$OUT"
+    } 2>&1 | tee "$OUT.part"
+    cat "$OUT.part" >> "$OUT"
+    rm -f "$OUT.part"
+    echo "done $day" | tee -a "$OUT"
 done
 
 echo | tee -a "$OUT"
