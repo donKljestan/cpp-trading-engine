@@ -283,12 +283,20 @@ int main(int argc, char** argv) {
         MultiSim multi;
         for (const auto& [name, events] : census.events) {
             const double mid = census.last_mid.count(name) ? census.last_mid[name] : 0.0;
-            if (mid <= 0.0) continue;
+            if (mid <= 0.0) {
+                std::fprintf(stderr, "skipping %s: no quotes in this recording\n", name.c_str());
+                continue;
+            }
 
             const auto found_inst =
                 std::find_if(instruments.begin(), instruments.end(),
                              [&](const llt::Instrument& i) { return i.symbol.view() == name; });
-            if (found_inst == instruments.end()) continue;
+            if (found_inst == instruments.end()) {
+                // Rules come from today's exchangeInfo, so a symbol delisted since has none.
+                std::fprintf(stderr, "skipping %s: no instrument rules on %s (delisted?)\n",
+                             name.c_str(), env.name);
+                continue;
+            }
 
             const double min_notional = std::max(found_inst->min_notional.to_double(),
                                                  found_inst->min_qty.to_double() * mid);

@@ -47,17 +47,55 @@ if [[ "${#recent[@]}" -eq 0 ]]; then
     exit 0
 fi
 
+# Scratch lives on the same volume as the capture, so expanding without a limit can
+# fill the disk and stop the recorder writing. The report must never threaten the
+# thing it is reporting on, so the oldest files are dropped until the rest fit.
+RESERVE_GB="${LLT_SCRATCH_RESERVE_GB:-15}"
+EXPANSION="${LLT_EXPANSION:-10}"  # gzip on this JSON runs about ten to one
+
+avail_mb=$(( $(df --output=avail -k "$DATA" | tail -1 | tr -d ' ') / 1024 ))
+budget_mb=$(( avail_mb - RESERVE_GB * 1024 ))
+
+if [[ "$budget_mb" -lt 1024 ]]; then
+    echo "  !! only $(( avail_mb / 1024 )) G free, not enough to expand anything safely"
+    echo "     the recorder needs that space more than this report does"
+    exit 0
+fi
+
+selected=()
+used_mb=0
+skipped=0
+for (( i = ${#recent[@]} - 1; i >= 0; i-- )); do
+    sz_mb=$(( $(stat -c %s "${recent[$i]}") / 1024 / 1024 + 1 ))
+    case "${recent[$i]}" in *.gz) sz_mb=$(( sz_mb * EXPANSION )) ;; esac
+    if (( used_mb + sz_mb > budget_mb )); then
+        skipped=$(( skipped + i + 1 ))
+        break
+    fi
+    used_mb=$(( used_mb + sz_mb ))
+    selected=("${recent[$i]}" "${selected[@]+"${selected[@]}"}")
+done
+
+if [[ "${#selected[@]}" -eq 0 ]]; then
+    echo "  !! the newest file alone would not fit in $(( budget_mb / 1024 )) G of scratch"
+    exit 0
+fi
+if [[ "$skipped" -gt 0 ]]; then
+    echo "  !! $skipped older file(s) skipped: expanding them all needs more than"
+    echo "     $(( budget_mb / 1024 )) G. run deploy/perday.sh for the full period."
+fi
+
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 
-for src in "${recent[@]}"; do
+for src in "${selected[@]}"; do
     case "$src" in
         *.gz) cp "$src" "$WORK/" && gunzip -q "$WORK/$(basename "$src")" ;;
         *)    cp "$src" "$WORK/" ;;
     esac
 done
 
-echo "  ${#recent[@]} files, $(du -sh "$WORK" | cut -f1) decompressed"
+echo "  ${#selected[@]} files, $(du -sh "$WORK" | cut -f1) decompressed"
 echo
 
 # A symbol with no fills is absent from the ranking even when it is being captured, so

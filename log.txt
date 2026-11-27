@@ -1,0 +1,346 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\nikola.kljestan\.ssh> ssh -i "C:\Users\nikola.kljestan\.ssh\trading_key_pair.pem" ubuntu@35.78.75.204
+Welcome to Ubuntu 24.04.5 LTS (GNU/Linux 7.0.0-1014-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Sat Nov 14 00:05:25 UTC 2026
+
+  System load:  1.01               Temperature:           -273.1 C
+  Usage of /:   50.6% of 57.08GB   Processes:             118
+  Memory usage: 20%                Users logged in:       0
+  Swap usage:   0%                 IPv4 address for ens5: 172.31.1.184
+
+ * Ubuntu Pro delivers the most comprehensive open source security and
+   compliance features.
+
+   https://ubuntu.com/aws/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+9 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+*** System restart required ***
+Last login: Fri Oct 30 11:26:22 2026 from 95.86.53.153
+ubuntu@ip-172-31-1-184:~$ cd cpp-trading-engine/
+ubuntu@ip-172-31-1-184:~/cpp-trading-engine$ ./deploy/daily.sh
+================================================================
+llt daily  2026-11-14 00:05:45 UTC
+================================================================
+== service ==
+  state     active since Wed 2026-10-28 21:12:24 UTC
+  restarts  0
+
+== today ==
+  connections  0
+  drops/errors 0
+
+== capture ==
+  files     400
+  on disk   26G
+  newest    md-20261113-231234.mdlog (written 1s ago, 522M)
+
+== disk ==
+  29G used of 58G, 29G free (51%)
+
+== verdict ==
+  healthy
+
+== since 2026-10-30 11:27 UTC ==
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-141227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-151227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-161227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-171227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-181227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-191227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-201227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-211227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-221227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261102-231227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261103-001227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261103-011227.mdlog: No space left on device
+
+gzip: /tmp/tmp.EBWTN7oxAt/md-20261103-021227.mdlog: No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-031227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-031227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-041227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-041227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-051227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-051227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-061227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-061227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-071227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-071227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-081227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-081227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-091227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-091227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-101227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-101227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-111227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-111227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-121227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-121227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-131227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-131227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-141227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-141227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-151227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-151227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-161227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-161227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-171227.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-171227.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-181228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-181228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-191228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-191228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-201228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-201228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-211228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-211228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-221228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-221228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261103-231228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261103-231228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-001228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-001228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-011228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-011228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-021228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-021228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-031228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-031228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-041228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-041228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-051228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-051228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-061228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-061228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-071228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-071228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-081228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-081228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-091228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-091228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-101228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-101228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-111228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-111228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-121228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-121228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-131228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-131228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-141228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-141228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-151228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-151228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-161228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-161228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-171228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-171228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-181228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-181228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-191228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-191228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-201228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-201228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-211228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-211228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-221228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-221228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261104-231228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261104-231228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-001228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-001228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-011228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-011228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-021228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-021228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-031228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-031228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-041228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-041228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-051228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-051228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-061228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-061228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-071228.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-071228.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-081229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-081229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-091229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-091229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-101229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-101229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-111229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-111229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-121229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-121229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-131229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-131229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-141229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-141229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-151229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-151229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-161229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-161229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-171229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-171229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-181229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-181229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-191229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-191229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-201229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-201229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-211229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-211229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-221229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-221229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261105-231229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261105-231229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-001229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-001229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-011229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-011229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-021229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-021229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-031229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-031229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-041229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-041229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-051229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-051229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-061229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-061229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-071229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-071229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-081229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-081229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-091229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-091229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-101229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-101229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-111229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-111229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-121229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-121229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-131229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-131229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-141229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-141229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-151229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-151229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-161229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-161229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-171229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-171229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-181229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-181229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-191229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-191229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-201229.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-201229.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-211230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-211230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-221230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-221230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261106-231230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261106-231230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-001230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-001230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-011230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-011230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-021230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-021230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-031230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-031230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-041230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-041230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-051230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-051230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-061230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-061230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-071230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-071230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-081230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-081230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-091230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-091230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-101230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-101230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-111230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-111230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-121230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-121230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-131230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-131230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-141230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-141230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-151230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-151230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-161230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-161230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-171230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-171230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-181230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-181230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-191230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-191230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-201230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-201230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-211230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-211230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-221230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-221230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261107-231230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261107-231230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-001230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-001230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-011230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-011230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-021230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-021230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-031230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-031230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-041230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-041230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-051230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-051230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-061230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-061230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-071230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-071230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-081230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-081230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-091230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-091230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-101230.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-101230.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-111231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-111231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-121231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-121231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-131231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-131231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-141231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-141231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-151231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-151231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-161231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-161231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-171231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-171231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-181231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-181231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-191231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-191231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-201231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-201231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-211231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-211231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-221231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-221231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261108-231231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261108-231231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-001231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-001231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-011231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-011231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-021231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-021231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-031231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-031231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-041231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-041231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-051231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-051231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-061231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-061231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-071231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-071231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-081231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-081231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-091231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-091231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-101231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-101231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-111231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-111231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-121231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-121231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-131231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-131231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-141231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-141231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-151231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-151231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-161231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-161231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-171231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-171231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-181231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-181231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-191231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-191231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-201231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-201231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-211231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-211231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-221231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-221231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261109-231231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261109-231231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-001231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-001231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-011231.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-011231.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-021232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-021232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-031232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-031232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-041232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-041232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-051232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-051232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-061232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-061232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-071232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-071232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-081232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-081232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-091232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-091232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-101232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-101232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-111232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-111232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-121232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-121232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-131232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-131232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-141232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-141232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-151232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-151232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-161232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-161232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-171232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-171232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-181232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-181232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-191232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-191232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-201232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-201232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-211232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-211232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-221232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-221232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261110-231232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261110-231232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-001232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-001232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-011232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-011232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-021232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-021232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-031232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-031232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-041232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-041232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-051232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-051232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-061232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-061232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-071232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-071232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-081232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-081232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-091232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-091232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-101232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-101232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-111232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-111232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-121232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-121232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-131232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-131232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-141232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-141232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-151232.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-151232.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-161233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-161233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-171233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-171233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-181233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-181233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-191233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-191233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-201233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-201233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-211233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-211233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-221233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-221233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261111-231233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261111-231233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-001233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-001233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-011233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-011233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-021233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-021233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-031233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-031233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-041233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-041233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-051233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-051233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-061233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-061233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-071233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-071233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-081233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-081233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-091233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-091233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-101233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-101233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-111233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-111233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-121233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-121233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-131233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-131233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-141233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-141233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-151233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-151233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-161233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-161233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-171233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-171233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-181233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-181233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-191233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-191233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-201233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-201233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-211233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-211233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-221233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-221233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261112-231233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261112-231233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-001233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-001233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-011233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-011233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-021233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-021233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-031233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-031233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-041233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-041233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-051233.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-051233.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-061234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-061234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-071234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-071234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-081234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-081234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-091234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-091234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-101234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-101234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-111234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-111234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-121234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-121234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-131234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-131234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-141234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-141234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-151234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-151234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-161234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-161234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-171234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-171234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-181234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-181234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-191234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-191234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-201234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-201234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-211234.mdlog.gz' to '/tmp/tmp.EBWTN7oxAt/md-20261113-211234.mdlog.gz': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-221234.mdlog' to '/tmp/tmp.EBWTN7oxAt/md-20261113-221234.mdlog': No space left on device
+cp: error copying '/home/ubuntu/data/md-20261113-231234.mdlog' to '/tmp/tmp.EBWTN7oxAt/md-20261113-231234.mdlog': No space left on device
+  349 files, 29G decompressed
