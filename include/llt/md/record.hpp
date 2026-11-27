@@ -13,6 +13,8 @@
 #include <string_view>
 #include <vector>
 
+struct gzFile_s;  // zlib's file handle, declared here so callers need not include zlib.h
+
 namespace llt::md {
 
 inline constexpr uint32_t kMagic   = 0x5254'4C4CU;  // "LLTR"
@@ -67,6 +69,7 @@ private:
     uint64_t          bytes_   = 0;
 };
 
+// Reads plain and gzip-compressed recordings alike; zlib tells them apart.
 class RecordReader {
 public:
     RecordReader() = default;
@@ -88,7 +91,7 @@ public:
     [[nodiscard]] bool truncated() const noexcept { return truncated_; }
 
 private:
-    std::FILE*        file_ = nullptr;
+    gzFile_s*         file_ = nullptr;
     FileHeader        header_{};
     std::vector<char> payload_;
     bool              truncated_ = false;

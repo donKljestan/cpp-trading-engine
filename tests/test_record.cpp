@@ -4,8 +4,10 @@
 #include "llt/venue/binance/bn_feed.hpp"
 
 #include <cstdio>
+#include <cstring>
 #include <string>
 #include <vector>
+#include <zlib.h>
 
 namespace {
 
@@ -42,6 +44,26 @@ bool write_fixture() {
     return true;
 }
 
+// Compresses the plain fixture as compress.sh does, so reading is checked against the
+// same format the capture host produced.
+bool gzip_fixture(const char* gz_path) {
+    std::FILE* in = std::fopen(kPath, "rb");
+    if (in == nullptr) return false;
+    gzFile out = gzopen(gz_path, "wb9");
+    if (out == nullptr) {
+        std::fclose(in);
+        return false;
+    }
+    char   buf[4096];
+    size_t n  = 0;
+    bool   ok = true;
+    while (ok && (n = std::fread(buf, 1, sizeof(buf), in)) > 0) {
+        ok = gzwrite(out, buf, static_cast<unsigned>(n)) == static_cast<int>(n);
+    }
+    std::fclose(in);
+    return gzclose(out) == Z_OK && ok;
+}
+
 }  // namespace
 
 LLT_TEST(record_roundtrip_preserves_payloads_and_timestamps) {
@@ -64,6 +86,100 @@ LLT_TEST(record_roundtrip_preserves_payloads_and_timestamps) {
 
     LLT_CHECK(!r.next(hdr, payload));
     LLT_CHECK(!r.truncated());
+}
+
+LLT_TEST(record_reads_a_gzip_compressed_recording_like_a_plain_one) {
+    LLT_CHECK(write_fixture());
+    const char* gz = "/tmp/llt_record_roundtrip.mdlog.gz";
+    LLT_CHECK(gzip_fixture(gz));
+
+    llt::md::RecordReader r;
+    LLT_CHECK(r.open(gz));
+
+    llt::md::RecordHeader hdr;
+    std::string_view      payload;
+    for (size_t i = 0; i < 3; ++i) {
+        LLT_CHECK(r.next(hdr, payload));
+        LLT_CHECK_EQ(hdr.recv_tsc, 1000ULL + i);
+        LLT_CHECK(payload == kPayloads[i]);
+    }
+    LLT_CHECK(!r.next(hdr, payload));
+    LLT_CHECK(!r.truncated());
+    std::remove(gz);
+}
+
+LLT_TEST(record_reports_a_gzip_file_that_ends_early_as_truncated) {
+    LLT_CHECK(write_fixture());
+    const char* gz  = "/tmp/llt_record_whole.mdlog.gz";
+    const char* cut = "/tmp/llt_record_cut.mdlog.gz";
+    LLT_CHECK(gzip_fixture(gz));
+
+    std::FILE* f = std::fopen(gz, "rb");
+    LLT_CHECK(f != nullptr);
+    if (f == nullptr) return;
+    std::vector<char> all;
+    char              buf[4096];
+    size_t            n = 0;
+    while ((n = std::fread(buf, 1, sizeof(buf), f)) > 0) all.insert(all.end(), buf, buf + n);
+    std::fclose(f);
+
+    // Three quarters of the stream: what a copy that stopped part way would leave.
+    f = std::fopen(cut, "wb");
+    LLT_CHECK(f != nullptr);
+    if (f == nullptr) return;
+    std::fwrite(all.data(), 1, all.size() * 3 / 4, f);
+    std::fclose(f);
+
+    llt::md::RecordReader r;
+    LLT_CHECK(r.open(cut));
+
+    llt::md::RecordHeader hdr;
+    std::string_view      payload;
+    size_t                read = 0;
+    while (r.next(hdr, payload)) ++read;
+
+    // Stopping silently here is how a partial day looks the same as a whole one.
+    LLT_CHECK(read < 3U);
+    LLT_CHECK(r.truncated());
+    std::remove(gz);
+    std::remove(cut);
+}
+
+LLT_TEST(record_reports_a_partial_record_header_as_truncated) {
+    LLT_CHECK(write_fixture());
+
+    std::FILE* f = std::fopen(kPath, "rb");
+    LLT_CHECK(f != nullptr);
+    if (f == nullptr) return;
+    std::vector<char> all;
+    char              buf[4096];
+    size_t            n = 0;
+    while ((n = std::fread(buf, 1, sizeof(buf), f)) > 0) all.insert(all.end(), buf, buf + n);
+    std::fclose(f);
+
+    // File header, two whole records, then ten bytes of the third record's header.
+    const size_t keep = sizeof(llt::md::FileHeader) + 2 * sizeof(llt::md::RecordHeader) +
+                        std::strlen(kPayloads[0]) + std::strlen(kPayloads[1]) + 10;
+    LLT_CHECK(keep < all.size());
+
+    const char* cut = "/tmp/llt_record_cut_header.mdlog";
+    f               = std::fopen(cut, "wb");
+    LLT_CHECK(f != nullptr);
+    if (f == nullptr) return;
+    std::fwrite(all.data(), 1, keep, f);
+    std::fclose(f);
+
+    llt::md::RecordReader r;
+    LLT_CHECK(r.open(cut));
+
+    llt::md::RecordHeader hdr;
+    std::string_view      payload;
+    size_t                read = 0;
+    while (r.next(hdr, payload)) ++read;
+
+    LLT_CHECK_EQ(read, 2U);
+    LLT_CHECK(r.truncated());
+    std::remove(cut);
 }
 
 LLT_TEST(record_rejects_a_file_that_is_not_a_recording) {

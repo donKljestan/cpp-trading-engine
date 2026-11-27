@@ -1,6 +1,7 @@
 #include "llt/md/record.hpp"
 
 #include <cstring>
+#include <zlib.h>
 
 #include "llt/core/clock.hpp"
 
@@ -9,6 +10,12 @@ namespace {
 
 constexpr size_t kIoBuffer  = 1 << 20;
 constexpr size_t kMaxRecord = 16 << 20;  // a frame larger than this means a corrupt file
+
+// gzread takes and returns int, so the narrowing from size_t happens once, here.
+bool read_exact(gzFile f, void* dst, size_t n) noexcept {
+    const int got = gzread(f, dst, static_cast<unsigned>(n));
+    return got >= 0 && static_cast<size_t>(got) == n;
+}
 
 }  // namespace
 
@@ -71,11 +78,13 @@ RecordReader::~RecordReader() { close(); }
 bool RecordReader::open(const std::string& path) {
     close();
 
-    file_ = std::fopen(path.c_str(), "rb");
+    // gzopen reads a file that is not gzip as it is, so .mdlog and .mdlog.gz share this path.
+    file_ = gzopen(path.c_str(), "rb");
     if (file_ == nullptr) return false;
+    static_cast<void>(gzbuffer(file_, static_cast<unsigned>(kIoBuffer)));
 
-    if (std::fread(&header_, sizeof(header_), 1, file_) != 1 ||
-        header_.magic != kMagic || header_.version != kVersion) {
+    if (!read_exact(file_, &header_, sizeof(header_)) || header_.magic != kMagic ||
+        header_.version != kVersion) {
         close();
         return false;
     }
@@ -84,7 +93,7 @@ bool RecordReader::open(const std::string& path) {
 
 void RecordReader::close() noexcept {
     if (file_ != nullptr) {
-        std::fclose(file_);
+        static_cast<void>(gzclose(file_));
         file_ = nullptr;
     }
     truncated_ = false;
@@ -93,7 +102,15 @@ void RecordReader::close() noexcept {
 bool RecordReader::next(RecordHeader& out, std::string_view& payload) {
     if (file_ == nullptr) return false;
 
-    if (std::fread(&out, sizeof(out), 1, file_) != 1) return false;  // clean EOF
+    const int got = gzread(file_, &out, static_cast<unsigned>(sizeof(out)));
+    if (got != static_cast<int>(sizeof(out))) {
+        // No bytes at the end of the stream is a clean end. A partial header, or a
+        // deflate stream that stops early, is a file that was cut off mid-write.
+        int err = Z_OK;
+        static_cast<void>(gzerror(file_, &err));
+        if (got > 0 || (err != Z_OK && err != Z_STREAM_END)) truncated_ = true;
+        return false;
+    }
 
     if (out.length > kMaxRecord) {
         truncated_ = true;
@@ -101,8 +118,7 @@ bool RecordReader::next(RecordHeader& out, std::string_view& payload) {
     }
 
     payload_.resize(out.length);
-    if (out.length != 0 &&
-        std::fread(payload_.data(), 1, out.length, file_) != out.length) {
+    if (out.length != 0 && !read_exact(file_, payload_.data(), out.length)) {
         // A recorder killed mid-write leaves a partial tail; report it rather than
         // silently treating it as the end of the data.
         truncated_ = true;

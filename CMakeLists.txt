@@ -16,6 +16,7 @@ set(LLT_SANITIZER "" CACHE STRING "Sanitizer to enable: address, thread, undefin
 
 find_package(Threads REQUIRED)
 find_package(OpenSSL REQUIRED)
+find_package(ZLIB REQUIRED)
 
 # Shared warning and optimisation policy. Every target links this.
 add_library(llt_flags INTERFACE)
@@ -67,7 +68,7 @@ add_library(llt_core STATIC
     src/venue/binance/bn_rest.cpp
 )
 target_include_directories(llt_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
-target_link_libraries(llt_core PUBLIC llt_flags Threads::Threads OpenSSL::SSL OpenSSL::Crypto)
+target_link_libraries(llt_core PUBLIC llt_flags Threads::Threads OpenSSL::SSL OpenSSL::Crypto ZLIB::ZLIB)
 
 add_executable(llt_bot src/main.cpp)
 target_link_libraries(llt_bot PRIVATE llt_core)

@@ -1,17 +1,13 @@
 #!/usr/bin/env bash
-# Runs every analysis that needs the raw capture, one day at a time, and writes the
-# results where they will outlive the machine.
-#
-# Done before shutting a capture host down. Afterwards only these outputs remain, and
-# re-running anything means restoring a snapshot and rebuilding, so it is cheaper to
-# spend an hour now than an afternoon later.
-#
-# A day at a time because the capture compresses roughly ten to one: a fortnight
-# expands to several times the size of the disk it is stored on.
+# Runs the analyses that need the raw capture, one day at a time, into one results file.
+# The tools read the .mdlog.gz files directly, so nothing is expanded to disk.
 #
 #   deploy/perday.sh [output.txt]   (default: perday.txt in the repository root)
 
 set -uo pipefail
+
+# Files sort chronologically only if names compare bytewise.
+export LC_ALL=C
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO="${LLT_REPO:-$(dirname "$SCRIPT_DIR")}"
@@ -28,7 +24,7 @@ for tool in "$BACKTEST" "$QUEUE_PROBE" "$REPLAY"; do
     [[ -x "$tool" ]] || { echo "missing $tool; run ./build.sh release" >&2; exit 1; }
 done
 
-mapfile -t days < <(find "$DATA" -name 'md-*.mdlog*' -printf '%f\n' |
+mapfile -t days < <(find "$DATA" -maxdepth 1 -name 'md-*.mdlog*' -printf '%f\n' |
                     sed -n 's/^md-\([0-9]\{8\}\)-.*/\1/p' | sort -u)
 
 if [[ "${#days[@]}" -eq 0 ]]; then
@@ -43,43 +39,29 @@ fi
 } | tee "$OUT"
 
 for day in "${days[@]}"; do
-    # The recorder shares this volume, and a full disk stops it writing. Headroom is
-    # checked against the expanded size of the day, not against a fixed guess.
-    day_mb=$(( $(du -c -m "$DATA"/md-"$day"-*.mdlog* 2>/dev/null | tail -1 | cut -f1) * 10 ))
-    avail_mb=$(( $(df --output=avail -k "$DATA" | tail -1 | tr -d ' ') / 1024 ))
-    reserve_mb=$(( ${LLT_SCRATCH_RESERVE_GB:-15} * 1024 ))
-
-    if (( day_mb + reserve_mb > avail_mb )); then
-        echo "skipping $day: needs about $(( day_mb / 1024 )) G expanded, only $(( avail_mb / 1024 )) G free" |
-            tee -a "$OUT"
-        continue
-    fi
-
-    WORK=$(mktemp -d)
-    cp "$DATA"/md-"$day"-*.mdlog* "$WORK/" 2>/dev/null
-    gunzip -q "$WORK"/*.gz 2>/dev/null
-
-    if ! compgen -G "$WORK/*.mdlog" > /dev/null; then
-        rm -rf "$WORK"
-        continue
-    fi
+    files=("$DATA"/md-"$day"-*.mdlog*)
 
     {
         echo
         echo "================================================================"
-        echo "day $day   ($(du -sh "$WORK" | cut -f1) expanded)"
+        echo "day $day   (${#files[@]} files, $(du -ch "${files[@]}" | tail -1 | cut -f1) compressed)"
         echo "================================================================"
-        # The journal went with the server, so gaps can only be read from the data.
-        "$REPLAY" "$WORK"/*.mdlog | grep -E 'TRUNCATED|records over|decoded:|gaps over'
-        echo
-        "$BACKTEST" "$WORK"/*.mdlog --all \
-            --cancel-per-trade "$CANCEL_PER_TRADE" --buffer-bps "$BUFFER_BPS"
-        # Re-measured per day: the cancellation ratio the whole conclusion rests on was
-        # estimated from a single afternoon, and it may not be stable across regimes.
-        "$QUEUE_PROBE" "$WORK"/*.mdlog
-    } 2>&1 | tee -a "$OUT"
 
-    rm -rf "$WORK"
+        # md_replay prints one line per file it opened, so a day read in part cannot
+        # pass for a whole one. The journal went with the server, so gaps in the capture
+        # are only visible here.
+        replay=$("$REPLAY" "${files[@]}" 2>&1)
+        opened=$(grep -cE '^[^ ]+\.mdlog(\.gz)? +[0-9]+ records' <<< "$replay")
+        grep -E 'TRUNCATED|cannot read|records over|decoded:|gaps over' <<< "$replay"
+        if [[ "$opened" -ne "${#files[@]}" ]]; then
+            echo "!! read $opened of ${#files[@]} files, so this day is incomplete"
+        fi
+
+        echo
+        "$BACKTEST" "${files[@]}" --all \
+            --cancel-per-trade "$CANCEL_PER_TRADE" --buffer-bps "$BUFFER_BPS"
+        "$QUEUE_PROBE" "${files[@]}"
+    } 2>&1 | tee -a "$OUT"
 done
 
 echo | tee -a "$OUT"
