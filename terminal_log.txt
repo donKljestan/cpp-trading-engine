@@ -1,0 +1,1599 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\nikola.kljestan> wsl
+Windows Subsystem for Linux has no installed distributions.
+You can resolve this by installing a distribution with the instructions below:
+
+Use 'wsl.exe --list --online' to list available distributions
+and 'wsl.exe --install <Distro>' to install.
+PS C:\Users\nikola.kljestan> wsl --install -d Ubuntu
+Downloading: Ubuntu
+Installing: Ubuntu
+Distribution successfully installed. It can be launched via 'wsl.exe -d Ubuntu'
+Launching Ubuntu...
+Provisioning the new WSL instance Ubuntu
+This might take a while...
+Create a default Unix user account: nikolakljestan
+New password:
+Retype new password:
+passwd: password updated successfully
+usermod: no changes
+Help improve Ubuntu!
+
+Help us improve Ubuntu features and compatibility by sharing system reports with Canonical.
+Reports are sent anonymously and do not contain any personal data.
+For legal details, please visit: https://ubuntu.com/legal/systems-information-notice
+
+We will save your answer to Windows and will only ask you once.
+
+Would you like to opt-in to platform metrics collection (Y/n)? To see an example of the data collected, enter 'e'.
+[Y/n/e]: n
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ sudo apt update
+[sudo: authenticate] Password:
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://archive.ubuntu.com/ubuntu resolute InRelease
+Get:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [764 kB]
+Get:5 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [16.0 MB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [165 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [228 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [74.4 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.7 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 c-n-f Metadata [3552 B]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [615 kB]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [20.0 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [3728 B]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Components [212 B]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 c-n-f Metadata [120 B]
+Get:19 http://archive.ubuntu.com/ubuntu resolute/universe Translation-en [6329 kB]
+Get:20 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Components [4556 kB]
+Get:21 http://archive.ubuntu.com/ubuntu resolute/universe amd64 c-n-f Metadata [313 kB]
+Get:22 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [290 kB]
+Get:23 http://archive.ubuntu.com/ubuntu resolute/multiverse Translation-en [127 kB]
+Get:24 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Components [50.0 kB]
+Get:25 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 c-n-f Metadata [8276 B]
+Get:26 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [927 kB]
+Get:27 http://archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [205 kB]
+Get:28 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:29 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [401 kB]
+Get:30 http://archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
+Get:31 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [208 kB]
+Get:32 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 c-n-f Metadata [4704 B]
+Get:33 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [639 kB]
+Get:34 http://archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
+Get:35 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [21.0 kB]
+Get:36 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4168 B]
+Get:37 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Components [216 B]
+Get:38 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 c-n-f Metadata [256 B]
+Get:39 http://archive.ubuntu.com/ubuntu resolute-backports/main amd64 Components [212 B]
+Get:40 http://archive.ubuntu.com/ubuntu resolute-backports/main amd64 c-n-f Metadata [112 B]
+Get:41 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [3136 B]
+Get:42 http://archive.ubuntu.com/ubuntu resolute-backports/universe Translation-en [7988 B]
+Get:43 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1056 B]
+Get:44 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 c-n-f Metadata [116 B]
+Get:45 http://archive.ubuntu.com/ubuntu resolute-backports/restricted amd64 Components [216 B]
+Get:46 http://archive.ubuntu.com/ubuntu resolute-backports/restricted amd64 c-n-f Metadata [120 B]
+Get:47 http://archive.ubuntu.com/ubuntu resolute-backports/multiverse amd64 Components [216 B]
+Get:48 http://archive.ubuntu.com/ubuntu resolute-backports/multiverse amd64 c-n-f Metadata [120 B]
+Fetched 33.0 MB in 3s (10.3 MB/s)
+163 packages can be upgraded. Run 'apt list --upgradable' to see them.
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ sudo apt install -y build-essential cmake libssl-dev git
+Upgrading:
+  git      libbz2-1.0  libc-gconv-modules-extra  libssl3t64  openssl
+  git-man  libc-bin    libc6                     locales     openssl-provider-legacy
+
+Installing:
+  build-essential  cmake  libssl-dev
+
+Installing dependencies:
+  bzip2                    g++-15-x86-64-linux-gnu    libarchive13t64         libgomp1          libtsan2
+  cmake-data               g++-x86-64-linux-gnu       libasan8                libhwasan0        libubsan1
+  cpp                      gcc                        libc-dev-bin            libisl23          libuv1t64
+  cpp-15                   gcc-15                     libc6-dev               libitm1           linux-libc-dev
+  cpp-15-x86-64-linux-gnu  gcc-15-base                libcc1-0                libjsoncpp26      lto-disabled-list
+  cpp-x86-64-linux-gnu     gcc-15-x86-64-linux-gnu    libcrypt-dev            liblsan0          make
+  dpkg-dev                 gcc-x86-64-linux-gnu       libdpkg-perl            libmpc3           manpages-dev
+  fakeroot                 libalgorithm-diff-perl     libfakeroot             libquadmath0      rpcsvc-proto
+  g++                      libalgorithm-diff-xs-perl  libfile-fcntllock-perl  librhash1
+  g++-15                   libalgorithm-merge-perl    libgcc-15-dev           libstdc++-15-dev
+
+Suggested packages:
+  bzip2-doc        cpp-doc                    g++-multilib     automake  gcc-doc               glibc-doc
+  cmake-doc        gcc-15-locales             g++-15-multilib  libtool   gcc-15-multilib       bzr
+  cmake-format     cpp-15-doc                 gcc-15-doc       flex      gdb-x86-64-linux-gnu  libssl-doc
+  elpa-cmake-mode  debian-keyring             gcc-multilib     bison     lrzip                 libstdc++-15-doc
+  ninja-build      debian-tag2upload-keyring  autoconf         gdb       libc-devtools         make-doc
+
+Summary:
+  Upgrading: 10, Installing: 51, Removing: 0, Not Upgrading: 153
+  Download size: 117 MB
+  Space needed: 351 MB / 1024 GB available
+
+Get:1 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libc-gconv-modules-extra amd64 2.43-2ubuntu2.7 [1363 kB]
+Get:2 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libc6 amd64 2.43-2ubuntu2.7 [2104 kB]
+Get:3 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libc-bin amd64 2.43-2ubuntu2.7 [701 kB]
+Get:4 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libbz2-1.0 amd64 1.0.8-6ubuntu0.1 [36.2 kB]
+Get:5 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl-provider-legacy amd64 3.5.5-1ubuntu3.7 [39.7 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libssl3t64 amd64 3.5.5-1ubuntu3.7 [2368 kB]
+Get:7 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 locales all 2.43-2ubuntu2.7 [4226 kB]
+Get:8 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl amd64 3.5.5-1ubuntu3.7 [1243 kB]
+Get:9 http://archive.ubuntu.com/ubuntu resolute/main amd64 libuv1t64 amd64 1.51.0-2ubuntu1 [103 kB]
+Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libc-dev-bin amd64 2.43-2ubuntu2.7 [23.3 kB]
+Get:11 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 linux-libc-dev amd64 7.0.0-44.44 [1893 kB]
+Get:12 http://archive.ubuntu.com/ubuntu resolute/main amd64 rpcsvc-proto amd64 1.4.3-1build1 [68.3 kB]
+Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libc6-dev amd64 2.43-2ubuntu2.7 [2295 kB]
+Get:14 http://archive.ubuntu.com/ubuntu resolute/main amd64 gcc-15-base amd64 15.2.0-16ubuntu1 [39.0 kB]
+Get:15 http://archive.ubuntu.com/ubuntu resolute/main amd64 libisl23 amd64 0.27-1build1 [691 kB]
+Get:16 http://archive.ubuntu.com/ubuntu resolute/main amd64 libmpc3 amd64 1.3.1-3 [54.6 kB]
+Get:17 http://archive.ubuntu.com/ubuntu resolute/main amd64 cpp-15-x86-64-linux-gnu amd64 15.2.0-16ubuntu1 [12.9 MB]
+Get:18 http://archive.ubuntu.com/ubuntu resolute/main amd64 cpp-15 amd64 15.2.0-16ubuntu1 [1030 B]
+Get:19 http://archive.ubuntu.com/ubuntu resolute/main amd64 cpp-x86-64-linux-gnu amd64 4:15.2.0-5ubuntu1 [5840 B]
+Get:20 http://archive.ubuntu.com/ubuntu resolute/main amd64 cpp amd64 4:15.2.0-5ubuntu1 [22.4 kB]
+Get:21 http://archive.ubuntu.com/ubuntu resolute/main amd64 libcc1-0 amd64 16-20260322-1ubuntu1 [51.2 kB]
+Get:22 http://archive.ubuntu.com/ubuntu resolute/main amd64 libgomp1 amd64 16-20260322-1ubuntu1 [162 kB]
+Get:23 http://archive.ubuntu.com/ubuntu resolute/main amd64 libitm1 amd64 16-20260322-1ubuntu1 [30.0 kB]
+Get:24 http://archive.ubuntu.com/ubuntu resolute/main amd64 libasan8 amd64 16-20260322-1ubuntu1 [3184 kB]
+Get:25 http://archive.ubuntu.com/ubuntu resolute/main amd64 liblsan0 amd64 16-20260322-1ubuntu1 [1394 kB]
+Get:26 http://archive.ubuntu.com/ubuntu resolute/main amd64 libtsan2 amd64 16-20260322-1ubuntu1 [2849 kB]
+Get:27 http://archive.ubuntu.com/ubuntu resolute/main amd64 libubsan1 amd64 16-20260322-1ubuntu1 [1240 kB]
+Get:28 http://archive.ubuntu.com/ubuntu resolute/main amd64 libhwasan0 amd64 16-20260322-1ubuntu1 [1731 kB]
+Get:29 http://archive.ubuntu.com/ubuntu resolute/main amd64 libquadmath0 amd64 16-20260322-1ubuntu1 [155 kB]
+Get:30 http://archive.ubuntu.com/ubuntu resolute/main amd64 libgcc-15-dev amd64 15.2.0-16ubuntu1 [2866 kB]
+Get:31 http://archive.ubuntu.com/ubuntu resolute/main amd64 gcc-15-x86-64-linux-gnu amd64 15.2.0-16ubuntu1 [25.4 MB]
+Get:32 http://archive.ubuntu.com/ubuntu resolute/main amd64 gcc-15 amd64 15.2.0-16ubuntu1 [539 kB]
+Get:33 http://archive.ubuntu.com/ubuntu resolute/main amd64 gcc-x86-64-linux-gnu amd64 4:15.2.0-5ubuntu1 [1208 B]
+Get:34 http://archive.ubuntu.com/ubuntu resolute/main amd64 gcc amd64 4:15.2.0-5ubuntu1 [5010 B]
+Get:35 http://archive.ubuntu.com/ubuntu resolute/main amd64 libstdc++-15-dev amd64 15.2.0-16ubuntu1 [2920 kB]
+Get:36 http://archive.ubuntu.com/ubuntu resolute/main amd64 g++-15-x86-64-linux-gnu amd64 15.2.0-16ubuntu1 [14.4 MB]
+Get:37 http://archive.ubuntu.com/ubuntu resolute/main amd64 g++-15 amd64 15.2.0-16ubuntu1 [26.7 kB]
+Get:38 http://archive.ubuntu.com/ubuntu resolute/main amd64 g++-x86-64-linux-gnu amd64 4:15.2.0-5ubuntu1 [968 B]
+Get:39 http://archive.ubuntu.com/ubuntu resolute/main amd64 g++ amd64 4:15.2.0-5ubuntu1 [1100 B]
+Get:40 http://archive.ubuntu.com/ubuntu resolute/main amd64 make amd64 4.4.1-3 [197 kB]
+Get:41 http://archive.ubuntu.com/ubuntu resolute/main amd64 libdpkg-perl all 1.23.7ubuntu1 [289 kB]
+Get:42 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 bzip2 amd64 1.0.8-6ubuntu0.1 [34.3 kB]
+Get:43 http://archive.ubuntu.com/ubuntu resolute/main amd64 lto-disabled-list all 79 [14.2 kB]
+Get:44 http://archive.ubuntu.com/ubuntu resolute/main amd64 dpkg-dev all 1.23.7ubuntu1 [1062 kB]
+Get:45 http://archive.ubuntu.com/ubuntu resolute/main amd64 libcrypt-dev amd64 1:4.5.1-1 [122 kB]
+Get:46 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 build-essential amd64 12.12ubuntu2.26.04.2 [5158 B]
+Get:47 http://archive.ubuntu.com/ubuntu resolute/main amd64 cmake-data all 4.2.3-2ubuntu2 [2581 kB]
+Get:48 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libarchive13t64 amd64 3.8.5-1ubuntu2.3 [397 kB]
+Get:49 http://archive.ubuntu.com/ubuntu resolute/main amd64 libjsoncpp26 amd64 1.9.6-5 [84.0 kB]
+Get:50 http://archive.ubuntu.com/ubuntu resolute/main amd64 librhash1 amd64 1.4.6-1.1 [133 kB]
+Get:51 http://archive.ubuntu.com/ubuntu resolute/main amd64 cmake amd64 4.2.3-2ubuntu2 [13.7 MB]
+Get:52 http://archive.ubuntu.com/ubuntu resolute/main amd64 libfakeroot amd64 1.37.2-1 [34.0 kB]
+Get:53 http://archive.ubuntu.com/ubuntu resolute/main amd64 fakeroot amd64 1.37.2-1 [68.3 kB]
+Get:54 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 git-man all 1:2.53.0-1ubuntu1.1 [1197 kB]
+Get:55 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 git amd64 1:2.53.0-1ubuntu1.1 [4223 kB]
+Get:56 http://archive.ubuntu.com/ubuntu resolute/main amd64 libalgorithm-diff-perl all 1.201-1 [41.8 kB]
+Get:57 http://archive.ubuntu.com/ubuntu resolute/main amd64 libalgorithm-diff-xs-perl amd64 0.04-9 [11.5 kB]
+Get:58 http://archive.ubuntu.com/ubuntu resolute/main amd64 libalgorithm-merge-perl all 0.08-5 [11.4 kB]
+Get:59 http://archive.ubuntu.com/ubuntu resolute/main amd64 libfile-fcntllock-perl amd64 0.22-4ubuntu6 [32.8 kB]
+Get:60 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libssl-dev amd64 3.5.5-1ubuntu3.7 [2937 kB]
+Get:61 http://archive.ubuntu.com/ubuntu resolute/main amd64 manpages-dev all 6.17-1 [2183 kB]
+Fetched 117 MB in 4s (30.0 MB/s)
+Extracting templates from packages: 100%
+Preconfiguring packages ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../libc-gconv-modules-extra_2.43-2ubuntu2.7_amd64.deb ...
+Unpacking libc-gconv-modules-extra:amd64 (2.43-2ubuntu2.7) over (2.43-2ubuntu2.3) ...
+Setting up libc-gconv-modules-extra:amd64 (2.43-2ubuntu2.7) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../libc6_2.43-2ubuntu2.7_amd64.deb ...
+Unpacking libc6:amd64 (2.43-2ubuntu2.7) over (2.43-2ubuntu2.3) ...
+Setting up libc6:amd64 (2.43-2ubuntu2.7) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../libc-bin_2.43-2ubuntu2.7_amd64.deb ...
+Unpacking libc-bin (2.43-2ubuntu2.7) over (2.43-2ubuntu2.3) ...
+Setting up libc-bin (2.43-2ubuntu2.7) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../libbz2-1.0_1.0.8-6ubuntu0.1_amd64.deb ...
+Unpacking libbz2-1.0:amd64 (1.0.8-6ubuntu0.1) over (1.0.8-6build2) ...
+Setting up libbz2-1.0:amd64 (1.0.8-6ubuntu0.1) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../openssl-provider-legacy_3.5.5-1ubuntu3.7_amd64.deb ...
+Unpacking openssl-provider-legacy (3.5.5-1ubuntu3.7) over (3.5.5-1ubuntu3.4) ...
+Setting up openssl-provider-legacy (3.5.5-1ubuntu3.7) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../libssl3t64_3.5.5-1ubuntu3.7_amd64.deb ...
+Unpacking libssl3t64:amd64 (3.5.5-1ubuntu3.7) over (3.5.5-1ubuntu3.4) ...
+Setting up libssl3t64:amd64 (3.5.5-1ubuntu3.7) ...
+(Reading database ... 35908 files and directories currently installed.)
+Preparing to unpack .../00-locales_2.43-2ubuntu2.7_all.deb ...
+Unpacking locales (2.43-2ubuntu2.7) over (2.43-2ubuntu2.3) ...
+Preparing to unpack .../01-openssl_3.5.5-1ubuntu3.7_amd64.deb ...
+Unpacking openssl (3.5.5-1ubuntu3.7) over (3.5.5-1ubuntu3.4) ...
+Selecting previously unselected package libuv1t64:amd64.
+Preparing to unpack .../02-libuv1t64_1.51.0-2ubuntu1_amd64.deb ...
+Unpacking libuv1t64:amd64 (1.51.0-2ubuntu1) ...
+Selecting previously unselected package libc-dev-bin.
+Preparing to unpack .../03-libc-dev-bin_2.43-2ubuntu2.7_amd64.deb ...
+Unpacking libc-dev-bin (2.43-2ubuntu2.7) ...
+Selecting previously unselected package linux-libc-dev:amd64.
+Preparing to unpack .../04-linux-libc-dev_7.0.0-44.44_amd64.deb ...
+Unpacking linux-libc-dev:amd64 (7.0.0-44.44) ...
+Selecting previously unselected package rpcsvc-proto.
+Preparing to unpack .../05-rpcsvc-proto_1.4.3-1build1_amd64.deb ...
+Unpacking rpcsvc-proto (1.4.3-1build1) ...
+Selecting previously unselected package libc6-dev:amd64.
+Preparing to unpack .../06-libc6-dev_2.43-2ubuntu2.7_amd64.deb ...
+Unpacking libc6-dev:amd64 (2.43-2ubuntu2.7) ...
+Selecting previously unselected package gcc-15-base:amd64.
+Preparing to unpack .../07-gcc-15-base_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking gcc-15-base:amd64 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package libisl23:amd64.
+Preparing to unpack .../08-libisl23_0.27-1build1_amd64.deb ...
+Unpacking libisl23:amd64 (0.27-1build1) ...
+Selecting previously unselected package libmpc3:amd64.
+Preparing to unpack .../09-libmpc3_1.3.1-3_amd64.deb ...
+Unpacking libmpc3:amd64 (1.3.1-3) ...
+Selecting previously unselected package cpp-15-x86-64-linux-gnu.
+Preparing to unpack .../10-cpp-15-x86-64-linux-gnu_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking cpp-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Selecting previously unselected package cpp-15.
+Preparing to unpack .../11-cpp-15_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking cpp-15 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package cpp-x86-64-linux-gnu.
+Preparing to unpack .../12-cpp-x86-64-linux-gnu_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking cpp-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package cpp.
+Preparing to unpack .../13-cpp_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking cpp (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package libcc1-0:amd64.
+Preparing to unpack .../14-libcc1-0_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libcc1-0:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libgomp1:amd64.
+Preparing to unpack .../15-libgomp1_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libgomp1:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libitm1:amd64.
+Preparing to unpack .../16-libitm1_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libitm1:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libasan8:amd64.
+Preparing to unpack .../17-libasan8_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libasan8:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package liblsan0:amd64.
+Preparing to unpack .../18-liblsan0_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking liblsan0:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libtsan2:amd64.
+Preparing to unpack .../19-libtsan2_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libtsan2:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libubsan1:amd64.
+Preparing to unpack .../20-libubsan1_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libubsan1:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libhwasan0:amd64.
+Preparing to unpack .../21-libhwasan0_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libhwasan0:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libquadmath0:amd64.
+Preparing to unpack .../22-libquadmath0_16-20260322-1ubuntu1_amd64.deb ...
+Unpacking libquadmath0:amd64 (16-20260322-1ubuntu1) ...
+Selecting previously unselected package libgcc-15-dev:amd64.
+Preparing to unpack .../23-libgcc-15-dev_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking libgcc-15-dev:amd64 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package gcc-15-x86-64-linux-gnu.
+Preparing to unpack .../24-gcc-15-x86-64-linux-gnu_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking gcc-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Selecting previously unselected package gcc-15.
+Preparing to unpack .../25-gcc-15_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking gcc-15 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package gcc-x86-64-linux-gnu.
+Preparing to unpack .../26-gcc-x86-64-linux-gnu_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking gcc-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package gcc.
+Preparing to unpack .../27-gcc_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking gcc (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package libstdc++-15-dev:amd64.
+Preparing to unpack .../28-libstdc++-15-dev_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking libstdc++-15-dev:amd64 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package g++-15-x86-64-linux-gnu.
+Preparing to unpack .../29-g++-15-x86-64-linux-gnu_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking g++-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Selecting previously unselected package g++-15.
+Preparing to unpack .../30-g++-15_15.2.0-16ubuntu1_amd64.deb ...
+Unpacking g++-15 (15.2.0-16ubuntu1) ...
+Selecting previously unselected package g++-x86-64-linux-gnu.
+Preparing to unpack .../31-g++-x86-64-linux-gnu_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking g++-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package g++.
+Preparing to unpack .../32-g++_4%3a15.2.0-5ubuntu1_amd64.deb ...
+Unpacking g++ (4:15.2.0-5ubuntu1) ...
+Selecting previously unselected package make.
+Preparing to unpack .../33-make_4.4.1-3_amd64.deb ...
+Unpacking make (4.4.1-3) ...
+Selecting previously unselected package libdpkg-perl.
+Preparing to unpack .../34-libdpkg-perl_1.23.7ubuntu1_all.deb ...
+Unpacking libdpkg-perl (1.23.7ubuntu1) ...
+Selecting previously unselected package bzip2.
+Preparing to unpack .../35-bzip2_1.0.8-6ubuntu0.1_amd64.deb ...
+Unpacking bzip2 (1.0.8-6ubuntu0.1) ...
+Selecting previously unselected package lto-disabled-list.
+Preparing to unpack .../36-lto-disabled-list_79_all.deb ...
+Unpacking lto-disabled-list (79) ...
+Selecting previously unselected package dpkg-dev.
+Preparing to unpack .../37-dpkg-dev_1.23.7ubuntu1_all.deb ...
+Unpacking dpkg-dev (1.23.7ubuntu1) ...
+Selecting previously unselected package libcrypt-dev:amd64.
+Preparing to unpack .../38-libcrypt-dev_1%3a4.5.1-1_amd64.deb ...
+Unpacking libcrypt-dev:amd64 (1:4.5.1-1) ...
+Selecting previously unselected package build-essential.
+Preparing to unpack .../39-build-essential_12.12ubuntu2.26.04.2_amd64.deb ...
+Unpacking build-essential (12.12ubuntu2.26.04.2) ...
+Selecting previously unselected package cmake-data.
+Preparing to unpack .../40-cmake-data_4.2.3-2ubuntu2_all.deb ...
+Unpacking cmake-data (4.2.3-2ubuntu2) ...
+Selecting previously unselected package libarchive13t64:amd64.
+Preparing to unpack .../41-libarchive13t64_3.8.5-1ubuntu2.3_amd64.deb ...
+Unpacking libarchive13t64:amd64 (3.8.5-1ubuntu2.3) ...
+Selecting previously unselected package libjsoncpp26:amd64.
+Preparing to unpack .../42-libjsoncpp26_1.9.6-5_amd64.deb ...
+Unpacking libjsoncpp26:amd64 (1.9.6-5) ...
+Selecting previously unselected package librhash1:amd64.
+Preparing to unpack .../43-librhash1_1.4.6-1.1_amd64.deb ...
+Unpacking librhash1:amd64 (1.4.6-1.1) ...
+Selecting previously unselected package cmake.
+Preparing to unpack .../44-cmake_4.2.3-2ubuntu2_amd64.deb ...
+Unpacking cmake (4.2.3-2ubuntu2) ...
+Selecting previously unselected package libfakeroot:amd64.
+Preparing to unpack .../45-libfakeroot_1.37.2-1_amd64.deb ...
+Unpacking libfakeroot:amd64 (1.37.2-1) ...
+Selecting previously unselected package fakeroot.
+Preparing to unpack .../46-fakeroot_1.37.2-1_amd64.deb ...
+Unpacking fakeroot (1.37.2-1) ...
+Preparing to unpack .../47-git-man_1%3a2.53.0-1ubuntu1.1_all.deb ...
+Unpacking git-man (1:2.53.0-1ubuntu1.1) over (1:2.53.0-1ubuntu1) ...
+Preparing to unpack .../48-git_1%3a2.53.0-1ubuntu1.1_amd64.deb ...
+Unpacking git (1:2.53.0-1ubuntu1.1) over (1:2.53.0-1ubuntu1) ...
+Selecting previously unselected package libalgorithm-diff-perl.
+Preparing to unpack .../49-libalgorithm-diff-perl_1.201-1_all.deb ...
+Unpacking libalgorithm-diff-perl (1.201-1) ...
+Selecting previously unselected package libalgorithm-diff-xs-perl.
+Preparing to unpack .../50-libalgorithm-diff-xs-perl_0.04-9_amd64.deb ...
+Unpacking libalgorithm-diff-xs-perl (0.04-9) ...
+Selecting previously unselected package libalgorithm-merge-perl.
+Preparing to unpack .../51-libalgorithm-merge-perl_0.08-5_all.deb ...
+Unpacking libalgorithm-merge-perl (0.08-5) ...
+Selecting previously unselected package libfile-fcntllock-perl.
+Preparing to unpack .../52-libfile-fcntllock-perl_0.22-4ubuntu6_amd64.deb ...
+Unpacking libfile-fcntllock-perl (0.22-4ubuntu6) ...
+Selecting previously unselected package libssl-dev:amd64.
+Preparing to unpack .../53-libssl-dev_3.5.5-1ubuntu3.7_amd64.deb ...
+Unpacking libssl-dev:amd64 (3.5.5-1ubuntu3.7) ...
+Selecting previously unselected package manpages-dev.
+Preparing to unpack .../54-manpages-dev_6.17-1_all.deb ...
+Unpacking manpages-dev (6.17-1) ...
+Setting up manpages-dev (6.17-1) ...
+Setting up lto-disabled-list (79) ...
+Setting up libfile-fcntllock-perl (0.22-4ubuntu6) ...
+Setting up libalgorithm-diff-perl (1.201-1) ...
+Setting up libuv1t64:amd64 (1.51.0-2ubuntu1) ...
+Setting up linux-libc-dev:amd64 (7.0.0-44.44) ...
+Setting up libgomp1:amd64 (16-20260322-1ubuntu1) ...
+Setting up bzip2 (1.0.8-6ubuntu0.1) ...
+Setting up locales (2.43-2ubuntu2.7) ...
+Generating locales (this might take a while)...
+Generation complete.
+Setting up libfakeroot:amd64 (1.37.2-1) ...
+Setting up fakeroot (1.37.2-1) ...
+update-alternatives: using /usr/bin/fakeroot-sysv to provide /usr/bin/fakeroot (fakeroot) in auto mode
+Setting up rpcsvc-proto (1.4.3-1build1) ...
+Setting up make (4.4.1-3) ...
+Setting up libjsoncpp26:amd64 (1.9.6-5) ...
+Setting up libquadmath0:amd64 (16-20260322-1ubuntu1) ...
+Setting up libssl-dev:amd64 (3.5.5-1ubuntu3.7) ...
+Setting up libmpc3:amd64 (1.3.1-3) ...
+Setting up libdpkg-perl (1.23.7ubuntu1) ...
+Setting up libubsan1:amd64 (16-20260322-1ubuntu1) ...
+Setting up libhwasan0:amd64 (16-20260322-1ubuntu1) ...
+Setting up libcrypt-dev:amd64 (1:4.5.1-1) ...
+Setting up libasan8:amd64 (16-20260322-1ubuntu1) ...
+Setting up git-man (1:2.53.0-1ubuntu1.1) ...
+Setting up cmake-data (4.2.3-2ubuntu2) ...
+Setting up librhash1:amd64 (1.4.6-1.1) ...
+Setting up libtsan2:amd64 (16-20260322-1ubuntu1) ...
+Setting up libisl23:amd64 (0.27-1build1) ...
+Setting up libc-dev-bin (2.43-2ubuntu2.7) ...
+Setting up gcc-15-base:amd64 (15.2.0-16ubuntu1) ...
+Setting up openssl (3.5.5-1ubuntu3.7) ...
+Setting up libarchive13t64:amd64 (3.8.5-1ubuntu2.3) ...
+Setting up libalgorithm-diff-xs-perl (0.04-9) ...
+Setting up libcc1-0:amd64 (16-20260322-1ubuntu1) ...
+Setting up liblsan0:amd64 (16-20260322-1ubuntu1) ...
+Setting up libitm1:amd64 (16-20260322-1ubuntu1) ...
+Setting up libalgorithm-merge-perl (0.08-5) ...
+Setting up libgcc-15-dev:amd64 (15.2.0-16ubuntu1) ...
+Setting up cpp-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Setting up dpkg-dev (1.23.7ubuntu1) ...
+Setting up gcc-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Setting up git (1:2.53.0-1ubuntu1.1) ...
+Setting up cpp-15 (15.2.0-16ubuntu1) ...
+Setting up cmake (4.2.3-2ubuntu2) ...
+Setting up libc6-dev:amd64 (2.43-2ubuntu2.7) ...
+Setting up cpp-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Setting up gcc-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Setting up gcc-15 (15.2.0-16ubuntu1) ...
+Setting up libstdc++-15-dev:amd64 (15.2.0-16ubuntu1) ...
+Setting up cpp (4:15.2.0-5ubuntu1) ...
+Setting up g++-15-x86-64-linux-gnu (15.2.0-16ubuntu1) ...
+Setting up gcc (4:15.2.0-5ubuntu1) ...
+Setting up g++-x86-64-linux-gnu (4:15.2.0-5ubuntu1) ...
+Setting up g++-15 (15.2.0-16ubuntu1) ...
+Setting up g++ (4:15.2.0-5ubuntu1) ...
+update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode
+Setting up build-essential (12.12ubuntu2.26.04.2) ...
+Processing triggers for systemd (259.5-0ubuntu3.4) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ git clone https://github.com/donKljestan/cpp-trading-engine.git
+Cloning into 'cpp-trading-engine'...
+remote: Enumerating objects: 426, done.
+remote: Counting objects: 100% (426/426), done.
+remote: Compressing objects: 100% (261/261), done.
+remote: Total 426 (delta 207), reused 347 (delta 128), pack-reused 0 (from 0)
+Receiving objects: 100% (426/426), 195.26 KiB | 1.97 MiB/s, done.
+Resolving deltas: 100% (207/207), done.
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ ls
+ AppData                                                                                        NetHood
+ 'Application Data'                                                                             OneDrive
+ Contacts                                                                                       Pictures
+ Cookies                                                                                        PrintHood
+ Desktop                                                                                        Recent
+ Documents                                                                                      'Saved Games'
+ Downloads                                                                                      Searches
+ Favorites                                                                                      SendTo
+ IntelGraphicsProfiles                                                                          'Start Menu'
+ Links                                                                                          Templates
+ 'Local Settings'                                                                               Videos
+ Music                                                                                          cpp-trading-engine
+ 'My Documents'                                                                                 ntuser.dat.LOG1
+ NTUSER.DAT                                                                                     ntuser.dat.LOG2
+ NTUSER.DAT{2abeb4b5-ba99-11f1-adba-bbb1468ce33c}.TM.blf                                        ntuser.ini
+ NTUSER.DAT{2abeb4b5-ba99-11f1-adba-bbb1468ce33c}.TMContainer00000000000000000001.regtrans-ms   synchrotek.jpg
+ NTUSER.DAT{2abeb4b5-ba99-11f1-adba-bbb1468ce33c}.TMContainer00000000000000000002.regtrans-ms
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ rm -rf cpp-trading-engine/
+nikolakljestan@SYLPT11107:/mnt/c/Users/nikola.kljestan$ cd ~
+nikolakljestan@SYLPT11107:~$ ls
+nikolakljestan@SYLPT11107:~$ git clone https://github.com/donKljestan/cpp-trading-engine.git
+Cloning into 'cpp-trading-engine'...
+remote: Enumerating objects: 426, done.
+remote: Counting objects: 100% (426/426), done.
+remote: Compressing objects: 100% (261/261), done.
+remote: Total 426 (delta 207), reused 347 (delta 128), pack-reused 0 (from 0)
+Receiving objects: 100% (426/426), 195.26 KiB | 2.75 MiB/s, done.
+Resolving deltas: 100% (207/207), done.
+nikolakljestan@SYLPT11107:~$ cd cpp-trading-engine/
+nikolakljestan@SYLPT11107:~/cpp-trading-engine$ ls
+CMakeLists.txt  README.md  build.sh  deploy  docs  include  log.txt  src  tests
+nikolakljestan@SYLPT11107:~/cpp-trading-engine$ ./build.sh release
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.5.5")
+-- Performing Test LLT_HAS_MARCH_NATIVE
+-- Performing Test LLT_HAS_MARCH_NATIVE - Success
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/nikolakljestan/cpp-trading-engine/build/release
+[  1%] Building CXX object CMakeFiles/llt_core.dir/src/core/cpu.cpp.o
+[  7%] Building CXX object CMakeFiles/llt_core.dir/src/exec/user_stream.cpp.o
+[  7%] Building CXX object CMakeFiles/llt_core.dir/src/core/clock.cpp.o
+[  7%] Building CXX object CMakeFiles/llt_core.dir/src/exec/signer.cpp.o
+[ 11%] Building CXX object CMakeFiles/llt_core.dir/src/net/tcp.cpp.o
+[ 11%] Building CXX object CMakeFiles/llt_core.dir/src/exec/ws_api.cpp.o
+[ 13%] Building CXX object CMakeFiles/llt_core.dir/src/md/record.cpp.o
+[ 15%] Building CXX object CMakeFiles/llt_core.dir/src/net/tls.cpp.o
+[ 17%] Building CXX object CMakeFiles/llt_core.dir/src/net/http.cpp.o
+[ 19%] Building CXX object CMakeFiles/llt_core.dir/src/net/ws.cpp.o
+[ 21%] Building CXX object CMakeFiles/llt_core.dir/src/risk/kill_switch.cpp.o
+[ 23%] Building CXX object CMakeFiles/llt_core.dir/src/venue/binance/bn_env.cpp.o
+[ 25%] Building CXX object CMakeFiles/llt_core.dir/src/venue/binance/bn_rest.cpp.o
+[ 26%] Linking CXX static library libllt_core.a
+[ 26%] Built target llt_core
+[ 34%] Building CXX object CMakeFiles/sym_scan.dir/src/tools/sym_scan.cpp.o
+[ 34%] Building CXX object CMakeFiles/llt_bot.dir/src/main.cpp.o
+[ 34%] Building CXX object CMakeFiles/md_replay.dir/src/tools/md_replay.cpp.o
+[ 34%] Building CXX object CMakeFiles/md_dump.dir/src/tools/md_dump.cpp.o
+[ 36%] Building CXX object CMakeFiles/lat_probe.dir/src/tools/lat_probe.cpp.o
+[ 38%] Building CXX object CMakeFiles/md_record.dir/src/tools/md_record.cpp.o
+[ 40%] Building CXX object CMakeFiles/queue_probe.dir/src/tools/queue_probe.cpp.o
+[ 42%] Building CXX object CMakeFiles/backtest.dir/src/tools/backtest.cpp.o
+[ 44%] Linking CXX executable lat_probe
+[ 46%] Linking CXX executable md_replay
+[ 48%] Linking CXX executable md_record
+[ 50%] Linking CXX executable md_dump
+[ 51%] Linking CXX executable queue_probe
+[ 53%] Linking CXX executable llt_bot
+[ 55%] Linking CXX executable sym_scan
+[ 55%] Built target llt_bot
+[ 57%] Building CXX object CMakeFiles/keygen.dir/src/tools/keygen.cpp.o
+[ 57%] Built target lat_probe
+[ 59%] Building CXX object CMakeFiles/auth_check.dir/src/tools/auth_check.cpp.o
+[ 61%] Linking CXX executable backtest
+[ 63%] Linking CXX executable keygen
+[ 63%] Built target md_replay
+[ 63%] Built target keygen
+[ 63%] Built target queue_probe
+[ 65%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_main.cpp.o
+[ 65%] Built target md_record
+[ 67%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_fixed.cpp.o
+[ 69%] Linking CXX executable auth_check
+[ 71%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_spsc.cpp.o
+[ 73%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_clock.cpp.o
+[ 75%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_json_scan.cpp.o
+[ 76%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_bn_parse.cpp.o
+[ 78%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_bn_rest.cpp.o
+[ 80%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_record.cpp.o
+[ 82%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_signals.cpp.o
+[ 84%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_quoter.cpp.o
+[ 86%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_sim.cpp.o
+[ 86%] Built target sym_scan
+[ 88%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_signer.cpp.o
+[ 88%] Built target backtest
+[ 90%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_order_manager.cpp.o
+[ 90%] Built target md_dump
+[ 92%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_user_stream.cpp.o
+[ 94%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_order_gateway.cpp.o
+[ 96%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_risk.cpp.o
+[ 98%] Building CXX object CMakeFiles/llt_tests.dir/tests/test_chaos.cpp.o
+[ 98%] Built target auth_check
+[100%] Linking CXX executable llt_tests
+[100%] Built target llt_tests
+Test project /home/nikolakljestan/cpp-trading-engine/build/release
+    Start 1: unit
+1/1 Test #1: unit .............................   Passed    0.09 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.09 sec
+
+built: build/release/llt_bot
+nikolakljestan@SYLPT11107:~/cpp-trading-engine$ LLT_DATA_DIR=/mnt/c/Users/nikola.kljestan/Downloads/data ./deploy/perday.sh ~/perday.txt
+per-day analysis of /mnt/c/Users/nikola.kljestan/Downloads/data
+generated 2026-11-27 21:08:49 UTC
+18 days, cancel per trade 6, buffer 2 bps
+
+================================================================
+day 20261028   (1.7G expanded)
+================================================================
+5615566 records over 45166.3 s (752.8 min)
+decoded: bookTicker 4043538   depth 885001   trades 687020
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+17 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+SAPIENUSDT         129      3.85      0.1127      1.88      79.1
+ALLUSDT             33      3.74      0.0339      1.59      73.4
+TACUSDT           1200      3.02      0.6217      2.92      87.4
+TUTUSDT            209      2.25      0.0258      0.54      93.7
+NEWTUSDT            55      2.06      0.0014      0.04      86.3
+CFGUSDT           1805      1.64     -0.3006      0.92      82.2
+ARCUSDT            348      0.94     -0.1799      0.60      78.9
+DATAIPUSDT        1327      0.67     -0.8336      1.31      86.2
+POPCATUSDT         129      0.46     -0.0998      0.43      75.3
+HANAUSDT          1526      0.22     -1.2280     -0.21      88.4
+CVXUSDT            935     -0.25     -1.0222     -0.40      88.5
+SPACEUSDT          131     -0.32     -0.1467      1.52      83.4
+TAUSDT             223     -0.40     -0.2607     -1.08      81.0
+SOONUSDT           117     -0.55     -0.1526      0.75      91.7
+INITUSDT          2752     -0.75     -3.6832     -1.03      95.3
+SAGAUSDT            74     -5.01     -0.2600      1.05      92.8
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           13420      0.14      0.06        0.00       2.4      41.2
+ARCUSDT           52796      0.11      0.03        0.00      11.7       7.5
+BTCUSDT          197796      0.33      0.31        0.00       4.2      23.1
+CFGUSDT          253967      0.04      0.01        0.00      11.3       7.9
+CVXUSDT          131281      0.13      0.02        0.00      12.1       7.3
+DATAIPUSDT        73084      0.12      0.02        0.00      19.9       4.0
+HANAUSDT         154868      0.07      0.04        0.00      17.3       4.8
+INITUSDT         189762      0.37      0.93        0.00      26.3       2.8
+NEWTUSDT          20973      0.08      0.03        0.00      10.2       8.8
+POPCATUSDT        28486      0.18      0.01        0.00       6.5      14.5
+SAGAUSDT          38218      0.06      0.01        0.00       9.5       9.5
+SAPIENUSDT        53027      0.03      0.02        0.00      26.4       2.8
+SOONUSDT          52981      0.05      0.01        0.00      16.1       5.2
+SPACEUSDT         82064      0.04      0.01        0.00      16.3       5.1
+TACUSDT           70813      0.06      0.01        0.00      19.9       4.0
+TAUSDT            90628      0.05      0.19        0.00      26.2       2.8
+TUTUSDT           48891      0.04      0.01        0.00      21.0       3.8
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261029   (4.7G expanded)
+================================================================
+14226464 records over 21600.2 s (360.0 min)
+decoded: bookTicker 10980961   depth 1169623   trades 2075879
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+CFGUSDT            875      2.83      0.3286      1.15      78.9
+SAGAUSDT           203      2.46      0.0454      0.60      92.5
+SPACEUSDT          249      2.09      0.0098      1.38      82.6
+SAPIENUSDT         298      1.60     -0.0574      1.09      85.1
+TACUSDT            587      1.07     -0.2750      2.01      85.7
+DATAIPUSDT         863      0.98     -0.4517      1.26      88.7
+ALLUSDT             73      0.61     -0.0592      1.78      75.8
+ARCUSDT            581      0.57     -0.4089      0.15      77.4
+NEWTUSDT           381     -0.18     -0.3898      0.66      81.8
+INITUSDT          4190     -0.58     -5.3958     -0.74      96.6
+POPCATUSDT         321     -1.24     -0.5195     -0.36      81.4
+TAUSDT             429     -1.38     -0.6934     -0.45      82.9
+TUTUSDT            440     -1.61     -0.7768     -0.18      92.7
+SOONUSDT          1208     -1.95     -2.5039     -1.51      94.1
+HANAUSDT          2543     -2.54     -5.4916     -0.65      91.7
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           35659      0.15      0.08        0.00       4.5      21.3
+ARCUSDT           88662      0.11      0.04        0.00      14.3       6.0
+BTCUSDT          400624      0.49      0.44        0.00       6.5      14.3
+CFGUSDT          111646      0.06      0.02        0.00       9.6       9.5
+DATAIPUSDT        77165      0.09      0.02        0.00      24.8       3.0
+HANAUSDT         171724      0.13      0.06        0.00      26.8       2.7
+INITUSDT         305084      0.50      1.14        0.00      27.3       2.7
+NEWTUSDT          45863      0.14      0.03        0.00      10.5       8.5
+POPCATUSDT        70742      0.11      0.01        0.00      12.1       7.3
+SAGAUSDT          74405      0.09      0.01        0.00       8.5      10.8
+SAPIENUSDT       122628      0.04      0.01        0.00      24.3       3.1
+SOONUSDT         150201      0.13      0.03        0.00      20.7       3.8
+SPACEUSDT        100881      0.06      0.01        0.00      14.5       5.9
+TACUSDT           23054      0.10      0.02        0.00      14.8       5.7
+TAUSDT           182600      0.05      0.16        0.00      25.4       2.9
+TUTUSDT          113003      0.04      0.01        0.00      19.9       4.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261030   (4.6G expanded)
+================================================================
+15331684 records over 14400.1 s (240.0 min)
+decoded: bookTicker 12241292   depth 796752   trades 2293639
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+BTCUSDT              2      4.36      0.0374     -0.16     100.0
+CFGUSDT           1995      3.09      0.8641      2.99      88.1
+TACUSDT            765      2.38      0.1580      3.58      85.8
+POPCATUSDT         569      2.30      0.0902      0.66      76.0
+SAGAUSDT           305      2.21      0.0410     -0.38      92.7
+SPACEUSDT          815      2.02      0.0217      1.86      79.9
+NEWTUSDT          1018      0.90     -0.5264      1.57      72.2
+HANAUSDT           920      0.73     -0.5497      1.43      87.3
+SAPIENUSDT         390      0.39     -0.2938      1.66      78.0
+TUTUSDT            533      0.32     -0.4353      0.16      92.8
+ALLUSDT            221      0.30     -0.2014      0.44      78.7
+TAUSDT             344      0.14     -0.3080      0.59      77.7
+SOONUSDT           922      0.06     -0.8712      0.14      89.8
+ARCUSDT            841      0.05     -0.7947      0.31      75.6
+DATAIPUSDT         553     -0.84     -0.7637      0.25      88.0
+INITUSDT          3524     -1.39     -5.2257     -1.42      94.9
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           45298      0.16      0.11        0.00      13.4       6.5
+ARCUSDT           66588      0.11      0.07        0.00      19.1       4.2
+BTCUSDT          253704      1.11      0.69        0.00       8.5      10.7
+CFGUSDT          139719      0.16      0.03        0.00      21.3       3.7
+DATAIPUSDT        40809      0.15      0.03        0.00      25.6       2.9
+HANAUSDT          44348      0.09      0.03        0.00      24.6       3.1
+INITUSDT         184883      0.36      0.72        0.00      20.6       3.8
+NEWTUSDT          55107      0.13      0.02        0.00      12.1       7.2
+POPCATUSDT        69261      0.28      0.02        0.00       7.2      12.9
+SAGAUSDT          85960      0.15      0.02        0.00      10.8       8.2
+SAPIENUSDT       100545      0.07      0.03        0.00      23.0       3.4
+SOONUSDT         116699      0.07      0.04        0.00      30.0       2.3
+SPACEUSDT         37593      0.14      0.03        0.00      31.3       2.2
+TACUSDT           36758      0.11      0.01        0.00      22.4       3.5
+TAUSDT            47432      0.04      0.08        0.00      35.7       1.8
+TUTUSDT           85633      0.09      0.02        0.00      18.7       4.4
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261031   (4.7G expanded)
+================================================================
+15736142 records over 50400.4 s (840.0 min)
+decoded: bookTicker 11812586   depth 2148005   trades 1775551
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+BTCUSDT              3      5.31      0.0769      5.52     100.0
+ALLUSDT            176      3.08      0.1054      2.13      73.7
+CFGUSDT           2144      2.69      0.6294      1.39      80.6
+HANAUSDT          5271      1.78     -0.5743      1.83      89.3
+TAUSDT             434      1.40     -0.1268      0.43      81.9
+NEWTUSDT           993      1.23     -0.3380      1.38      72.6
+DATAIPUSDT         820      0.94     -0.4397      1.07      87.2
+SAGAUSDT           378      0.87     -0.1841      1.18      93.8
+TACUSDT           2368      0.81     -1.3342      1.44      86.9
+POPCATUSDT         468      0.69     -0.3056     -0.35      82.4
+ARCUSDT           2387      0.66     -1.5344      0.50      73.6
+SOONUSDT          1819     -0.20     -2.0783     -0.37      91.5
+SAPIENUSDT         550     -0.49     -0.6468      0.71      81.7
+TUTUSDT            557     -0.50     -0.6805      0.45      92.3
+INITUSDT          8149     -1.45    -10.7548     -1.28      93.2
+SPACEUSDT          340     -1.46     -0.5496      0.37      83.9
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           30818      0.09      0.06        0.00       5.9      16.0
+ARCUSDT          247410      0.10      0.03        0.00      14.7       5.8
+BTCUSDT          924706      0.23      0.34        0.00       6.7      14.0
+CFGUSDT          210208      0.03      0.01        0.00      15.2       5.6
+DATAIPUSDT        53842      0.06      0.01        0.00      20.4       3.9
+HANAUSDT         329791      0.11      0.05        0.00      30.8       2.2
+INITUSDT         501411      0.22      0.34        0.00      17.7       4.7
+NEWTUSDT          94097      0.13      0.02        0.00       5.2      18.2
+POPCATUSDT        97734      0.15      0.01        0.00       6.5      14.4
+SAGAUSDT         121948      0.04      0.01        0.00      12.6       6.9
+SAPIENUSDT       305550      0.02      0.02        0.00      29.3       2.4
+SOONUSDT         302787      0.07      0.02        0.00      20.7       3.8
+SPACEUSDT         43907      0.11      0.04        0.00      11.1       8.0
+TACUSDT          139097      0.08      0.01        0.00      21.7       3.6
+TAUSDT           354465      0.04      0.03        0.00      30.6       2.3
+TUTUSDT          120993      0.04      0.00        0.00      16.2       5.2
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261101   (4.6G expanded)
+================================================================
+15565525 records over 57600.4 s (960.0 min)
+decoded: bookTicker 11369256   depth 2106468   trades 2089801
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+ALLUSDT            220      4.37      0.2804      2.34      76.4
+SAGAUSDT           471      2.80      0.1558      1.82      92.7
+TACUSDT           2097      2.45      0.4633      2.77      85.3
+DATAIPUSDT         821      2.21      0.0799      1.22      85.0
+CFGUSDT           1989      2.12      0.1043      1.73      76.7
+SAPIENUSDT         455      1.79     -0.0478      1.15      82.3
+SPACEUSDT          334      1.58     -0.0708      0.45      85.4
+HANAUSDT          3244      1.45     -0.8759      1.80      84.5
+ARCUSDT           1979      1.22     -0.7572      0.86      70.9
+POPCATUSDT         382      1.10     -0.1708     -0.01      84.9
+TAUSDT            1430      0.44     -1.0799      0.21      78.2
+NEWTUSDT          1184      0.43     -0.8423      1.09      76.9
+SOONUSDT          2227     -0.31     -2.4402      0.13      89.8
+INITUSDT         11319     -1.17    -15.6326     -1.17      94.1
+TUTUSDT           1132     -1.32     -1.8354     -0.74      92.4
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           35343      0.04      0.05        0.00      19.5       4.1
+ARCUSDT          188196      0.13      0.03        0.00      12.1       7.3
+BTCUSDT         1066030      0.14      0.22        0.00       7.0      13.3
+CFGUSDT          130022      0.03      0.01        0.00      16.7       5.0
+DATAIPUSDT        47660      0.06      0.01        0.00      12.0       7.4
+HANAUSDT         178087      0.08      0.03        0.00      17.4       4.8
+INITUSDT         669879      0.37      0.57        0.00      17.0       4.9
+NEWTUSDT         129004      0.14      0.02        0.00       8.1      11.3
+POPCATUSDT       104374      0.14      0.01        0.00       5.9      15.8
+SAGAUSDT         125759      0.04      0.00        0.00      13.6       6.3
+SAPIENUSDT       105741      0.03      0.03        0.00      25.4       2.9
+SOONUSDT         264397      0.09      0.02        0.00      17.8       4.6
+SPACEUSDT         52706      0.10      0.04        0.00      14.2       6.0
+TACUSDT           91980      0.08      0.01        0.00      16.7       5.0
+TAUSDT           350051      0.01      0.06        0.00      67.1       0.5
+TUTUSDT          144912      0.05      0.01        0.00      17.0       4.9
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261102   (4.7G expanded)
+================================================================
+15498748 records over 36000.2 s (600.0 min)
+decoded: bookTicker 12427944   depth 1582132   trades 1488672
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+CFGUSDT           1793      3.17      0.9577      1.58      79.1
+TUTUSDT            552      2.44      0.0966      0.92      93.9
+DATAIPUSDT         737      2.32      0.0920      1.43      87.7
+ALLUSDT             88      1.95     -0.0039      1.09      79.1
+ARCUSDT           1354      1.83     -0.1193      1.59      70.2
+SAGAUSDT           384      1.73     -0.0423      1.61      93.9
+SAPIENUSDT         463      1.46     -0.1223      1.22      77.8
+TACUSDT           1009      1.28     -0.3532      1.96      89.5
+HANAUSDT          2156      0.70     -1.3438      1.35      85.8
+NEWTUSDT           821      0.67     -0.5067      0.95      67.6
+SPACEUSDT          355      0.47     -0.2708      0.10      81.8
+SOONUSDT          1802     -0.11     -1.9671      0.03      91.0
+TAUSDT             830     -0.37     -0.9287      0.53      78.5
+INITUSDT          6631     -0.42     -7.2763     -0.68      91.5
+POPCATUSDT         333     -1.72     -0.6017      0.29      82.6
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           63314      0.11      0.05        0.00       4.4      21.8
+ARCUSDT          212092      0.16      0.03        0.00       8.1      11.4
+BTCUSDT          671344      0.33      0.46        0.00       5.4      17.7
+CFGUSDT          123086      0.04      0.01        0.00      18.4       4.4
+DATAIPUSDT        40500      0.07      0.01        0.00      15.2       5.6
+HANAUSDT         119646      0.08      0.03        0.00      21.5       3.7
+INITUSDT         424425      0.15      0.42        0.00      30.3       2.3
+NEWTUSDT         141238      0.12      0.01        0.00       5.6      16.8
+POPCATUSDT        60982      0.15      0.01        0.00       6.1      15.4
+SAGAUSDT         105533      0.06      0.01        0.00       9.9       9.1
+SAPIENUSDT       292667      0.02      0.01        0.00      22.9       3.4
+SOONUSDT         196173      0.14      0.03        0.00      17.1       4.9
+SPACEUSDT         26778      0.11      0.02        0.00      17.3       4.8
+TACUSDT           66282      0.10      0.01        0.00      14.8       5.8
+TAUSDT           188193      0.04      0.05        0.00      33.9       2.0
+TUTUSDT          106749      0.04      0.01        0.00      19.2       4.2
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261103   (4.5G expanded)
+================================================================
+15244892 records over 32400.2 s (540.0 min)
+decoded: bookTicker 12290487   depth 1406271   trades 1548134
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+TACUSDT            660      5.16      1.0063      2.61      88.5
+CFGUSDT           1039      2.60      0.2881      1.24      79.3
+DATAIPUSDT         488      1.67     -0.0780      1.15      88.8
+HANAUSDT          2188      1.24     -0.9530      1.10      86.7
+TAUSDT            1253      1.17     -0.3653      1.46      77.8
+SAGAUSDT           388      1.10     -0.1539      0.95      92.8
+NEWTUSDT           807      1.06     -0.3485      0.86      75.5
+ARCUSDT           1188      0.95     -0.6103      1.32      72.0
+SPACEUSDT          409      0.65     -0.2706     -0.04      84.8
+TUTUSDT            514      0.41     -0.3951      0.02      92.8
+SAPIENUSDT         381     -0.03     -0.3632      1.45      74.5
+POPCATUSDT         304     -0.62     -0.3914      0.54      75.1
+INITUSDT          4454     -0.67     -5.6456     -0.77      93.9
+SOONUSDT          1685     -0.73     -2.2540     -0.92      90.9
+ALLUSDT             45     -6.71     -0.2037      1.11      84.7
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           33909      0.10      0.06        0.00       2.6      36.9
+ARCUSDT          219749      0.20      0.03        0.00       6.4      14.5
+BTCUSDT          600707      0.41      0.52        0.00       4.7      20.2
+CFGUSDT           99125      0.03      0.01        0.00      10.8       8.3
+DATAIPUSDT        46948      0.06      0.01        0.00      10.9       8.1
+HANAUSDT         123252      0.12      0.04        0.00      18.6       4.4
+INITUSDT         365310      0.16      0.27        0.00      30.5       2.3
+NEWTUSDT         100584      0.13      0.01        0.00       5.9      15.8
+POPCATUSDT        62842      0.17      0.02        0.00       5.3      17.7
+SAGAUSDT         115946      0.05      0.01        0.00      11.5       7.7
+SAPIENUSDT       259342      0.03      0.01        0.00      21.4       3.7
+SOONUSDT         176511      0.11      0.02        0.00      16.1       5.2
+SPACEUSDT         39961      0.09      0.03        0.00      21.7       3.6
+TACUSDT           54032      0.08      0.01        0.00      14.3       6.0
+TAUSDT           141961      0.04      0.06        0.00      30.5       2.3
+TUTUSDT           83128      0.05      0.01        0.00      15.7       5.4
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261104   (4.3G expanded)
+================================================================
+14758119 records over 14400.1 s (240.0 min)
+decoded: bookTicker 12623591   depth 665009   trades 1469519
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+TACUSDT            793      3.24      0.4714      2.62      84.2
+ARCUSDT            604      1.27     -0.2198      0.66      73.2
+CFGUSDT            821      0.95     -0.3891      1.39      84.3
+SAGAUSDT           420      0.92     -0.2237      0.61      92.2
+DATAIPUSDT         320      0.62     -0.2233      0.00      86.4
+HANAUSDT           819      0.52     -0.5878      0.96      87.0
+SPACEUSDT          555      0.41     -0.4244      0.69      81.3
+NEWTUSDT           643      0.30     -0.5126     -0.09      68.5
+SOONUSDT           834      0.25     -0.7261      0.42      88.4
+TUTUSDT            308     -0.05     -0.3075      0.71      86.5
+SAPIENUSDT         360     -0.60     -0.4408      0.88      72.3
+TAUSDT             844     -0.87     -1.1999      0.48      80.8
+INITUSDT          2379     -1.32     -3.6399     -1.26      93.5
+POPCATUSDT         240     -1.82     -0.4559      0.05      75.9
+ALLUSDT            114     -1.88     -0.2385      0.75      80.4
+BTCUSDT              1    -90.80     -0.7141      7.13     100.0
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           33631      0.15      0.11        0.00       7.4      12.5
+ARCUSDT           78937      0.20      0.07        0.00       7.7      12.1
+BTCUSDT          259561      1.05      1.05        0.00       4.2      22.6
+CFGUSDT           60354      0.09      0.01        0.00       9.8       9.2
+DATAIPUSDT        24528      0.15      0.02        0.00       6.8      13.6
+HANAUSDT          47347      0.07      0.03        0.00      21.7       3.6
+INITUSDT         147504      0.21      0.26        0.00      26.4       2.8
+NEWTUSDT          27185      0.13      0.02        0.00       4.3      22.5
+POPCATUSDT        47337      0.26      0.02        0.00       5.1      18.5
+SAGAUSDT          90264      0.11      0.01        0.00      11.1       8.0
+SAPIENUSDT        48925      0.09      0.03        0.00      21.5       3.6
+SOONUSDT          82510      0.14      0.01        0.00      13.7       6.3
+SPACEUSDT         41516      0.11      0.03        0.00      23.8       3.2
+TACUSDT           37755      0.11      0.01        0.00      18.6       4.4
+TAUSDT            73076      0.13      0.17        0.00      16.8       4.9
+TUTUSDT           66167      0.20      0.01        0.00       6.8      13.7
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261105   (4.6G expanded)
+================================================================
+13618023 records over 28800.2 s (480.0 min)
+decoded: bookTicker 11522409   depth 1076719   trades 1018894
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+ALLUSDT             71      7.36      0.2122      0.94      74.6
+TACUSDT           1555      3.52      0.6282      2.85      88.2
+CFGUSDT           1816      2.34      0.2595      1.06      81.5
+SAGAUSDT           459      2.07      0.0096      1.18      89.8
+ARCUSDT           1220      1.90     -0.0542      1.94      66.7
+SPACEUSDT          685      1.61     -0.1401      1.56      81.4
+HANAUSDT          1049      1.30     -0.3693      1.98      80.1
+SOONUSDT          1612      1.25     -0.5788      0.82      81.3
+SAPIENUSDT         308      1.07     -0.1336      1.47      71.7
+NEWTUSDT           727      0.75     -0.4253      1.33      65.8
+TAUSDT             412      0.63     -0.2735      0.96      79.9
+TUTUSDT            395      0.59     -0.2721      0.35      89.9
+DATAIPUSDT         435      0.50     -0.3290      0.72      87.4
+POPCATUSDT         380      0.24     -0.3253      0.61      76.4
+INITUSDT          2653     -1.29     -4.2476     -1.48      92.4
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           29813      0.13      0.07        0.00       2.2      43.7
+ARCUSDT          237869      0.17      0.02        0.00       6.6      14.1
+BTCUSDT          531967      0.53      0.49        0.00       3.3      28.9
+CFGUSDT          113432      0.05      0.01        0.00      19.9       4.0
+DATAIPUSDT        25925      0.06      0.01        0.00      15.6       5.4
+HANAUSDT          41439      0.08      0.03        0.00      20.7       3.8
+INITUSDT         245333      0.12      0.26        0.00      32.1       2.1
+NEWTUSDT          49446      0.11      0.02        0.00       9.3       9.7
+POPCATUSDT        43650      0.20      0.02        0.00       4.6      21.0
+SAGAUSDT          71304      0.08      0.01        0.00      12.4       7.0
+SAPIENUSDT        94639      0.04      0.02        0.00      26.9       2.7
+SOONUSDT         104591      0.15      0.02        0.00      13.0       6.7
+SPACEUSDT         89556      0.06      0.02        0.00      22.0       3.5
+TACUSDT           58850      0.06      0.01        0.00      15.8       5.3
+TAUSDT            83277      0.05      0.15        0.00      34.6       1.9
+TUTUSDT           67908      0.10      0.01        0.00       8.4      11.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261106   (4.6G expanded)
+================================================================
+15870136 records over 21600.1 s (360.0 min)
+decoded: bookTicker 13833778   depth 941865   trades 1094493
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+CFGUSDT           1236      1.83     -0.0789      1.03      79.5
+TACUSDT            819      1.77     -0.0735      2.97      84.6
+HANAUSDT           708      1.30     -0.2539      1.46      87.0
+SPACEUSDT          275      1.29     -0.0901      1.08      76.7
+ARCUSDT           1058      1.27     -0.2701      1.20      71.3
+NEWTUSDT           597      0.63     -0.3956      0.58      70.8
+TAUSDT            2445      0.48     -1.7119      0.77      83.5
+POPCATUSDT         271      0.42     -0.2089      0.73      71.5
+SAPIENUSDT         213      0.23     -0.1809     -0.08      80.3
+SOONUSDT           702     -0.22     -0.7974     -0.13      85.9
+TUTUSDT            351     -0.58     -0.4338      0.14      88.6
+ALLUSDT             88     -0.97     -0.1373      1.60      64.1
+INITUSDT          1539     -1.33     -2.5018     -1.41      91.3
+DATAIPUSDT         352     -2.06     -0.7156      0.40      86.5
+SAGAUSDT           266     -2.50     -0.5989      0.32      92.1
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           26349      0.14      0.10        0.00       2.1      47.5
+ARCUSDT           99029      0.09      0.03        0.00      16.2       5.2
+BTCUSDT          399441      0.82      0.78        0.00       2.6      37.5
+CFGUSDT           80433      0.05      0.01        0.00      15.9       5.3
+DATAIPUSDT        25764      0.08      0.01        0.00      10.7       8.4
+HANAUSDT          37760      0.06      0.02        0.00      24.4       3.1
+INITUSDT         158030      0.12      0.29        0.00      27.1       2.7
+NEWTUSDT          32945      0.13      0.02        0.00       9.9       9.1
+POPCATUSDT        55125      0.27      0.01        0.00       4.8      19.6
+SAGAUSDT          79033      0.08      0.01        0.00       8.8      10.3
+SAPIENUSDT       204675      0.05      0.04        0.00      16.4       5.1
+SOONUSDT          91337      0.13      0.01        0.00      13.6       6.4
+SPACEUSDT        121350      0.04      0.03        0.00      23.6       3.2
+TACUSDT           46245      0.07      0.01        0.00      16.8       4.9
+TAUSDT           154779      0.04      0.20        0.00      30.6       2.3
+TUTUSDT           67226      0.12      0.01        0.00       8.4      10.9
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261107   (4.8G expanded)
+================================================================
+14853421 records over 68400.5 s (1140.0 min)
+decoded: bookTicker 10841525   depth 2585025   trades 1426871
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+ALLUSDT             60      7.53      0.1804      2.35      74.8
+TACUSDT           2085      3.05      1.0212      3.31      85.4
+HANAUSDT          3060      1.96     -0.1462      2.07      87.1
+POPCATUSDT         302      1.86     -0.0226      1.11      79.9
+SPACEUSDT          525      1.32     -0.1757      1.57      79.0
+ARCUSDT           1946      1.28     -0.6777      0.88      77.4
+SAPIENUSDT         391      0.85     -0.2151      1.33      80.9
+CFGUSDT           1455      0.80     -0.8211      1.32      80.1
+NEWTUSDT          1143      0.63     -0.7241      0.61      78.0
+DATAIPUSDT         487      0.38     -0.3948      1.97      90.5
+SOONUSDT          1048      0.21     -0.9728      0.29      86.1
+TUTUSDT            890      0.09     -0.8418     -0.10      92.4
+TAUSDT            8049      0.08     -7.6458      0.02      90.5
+SAGAUSDT           565     -0.18     -0.6116      0.51      93.4
+INITUSDT          2105     -0.90     -2.9270     -1.00      91.0
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           37599      0.16      0.06        0.00       3.4      28.6
+ARCUSDT          265586      0.11      0.01        0.00      13.1       6.6
+BTCUSDT         1264075      0.11      0.32        0.00       5.8      16.2
+CFGUSDT          162440      0.04      0.01        0.00      11.1       8.0
+DATAIPUSDT        51999      0.05      0.01        0.00      15.9       5.3
+HANAUSDT         262525      0.05      0.04        0.00      31.0       2.2
+INITUSDT         368517      0.07      0.20        0.00      32.4       2.1
+NEWTUSDT          72645      0.08      0.03        0.00      18.5       4.4
+POPCATUSDT        98111      0.20      0.01        0.00       4.1      23.2
+SAGAUSDT         170648      0.03      0.01        0.00      11.5       7.7
+SAPIENUSDT       240100      0.02      0.02        0.00      24.8       3.0
+SOONUSDT         199565      0.07      0.01        0.00      14.4       6.0
+SPACEUSDT        368567      0.05      0.02        0.00      13.6       6.3
+TACUSDT          102203      0.06      0.01        0.00      24.0       3.2
+TAUSDT           772760      0.21      0.32        0.00      21.2       3.7
+TUTUSDT          137269      0.06      0.01        0.00      14.8       5.7
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261108   (4.8G expanded)
+================================================================
+14610136 records over 57600.4 s (960.0 min)
+decoded: bookTicker 10381056   depth 2250153   trades 1978927
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+ALLUSDT             99     10.24      0.4228      2.09      74.7
+TACUSDT           1262      2.72      0.4360      2.67      88.5
+CFGUSDT           1905      2.59      0.4769      1.77      74.6
+HANAUSDT          3198      2.12      0.3012      2.15      92.1
+POPCATUSDT         385      1.08     -0.1750      0.58      83.6
+SOONUSDT           765      0.94     -0.4245      0.98      87.9
+SPACEUSDT          577      0.85     -0.3393      1.39      83.1
+ARCUSDT           1855      0.75     -1.1318      0.60      78.2
+DATAIPUSDT         380      0.73     -0.2368      1.32      90.1
+NEWTUSDT           854      0.51     -0.5827      0.67      79.3
+SAGAUSDT           500      0.41     -0.3931      0.86      93.8
+SAPIENUSDT         396     -0.01     -0.3845      1.79      76.3
+TAUSDT            7489     -0.60     -9.1120     -0.77      95.3
+TUTUSDT            715     -1.34     -1.1485     -0.06      91.8
+INITUSDT          3822     -1.41     -6.2990     -1.35      89.7
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           29894      0.17      0.07        0.00       3.3      29.1
+ARCUSDT          269762      0.07      0.02        0.00      19.2       4.2
+BTCUSDT         1017898      0.10      0.24        0.00       5.6      16.9
+CFGUSDT          139868      0.03      0.01        0.00      16.4       5.1
+DATAIPUSDT        33500      0.07      0.01        0.00      11.5       7.7
+HANAUSDT         240002      0.20      0.04        0.00      27.2       2.7
+INITUSDT         354012      0.11      0.26        0.00      26.3       2.8
+NEWTUSDT         123239      0.12      0.02        0.00       9.3       9.7
+POPCATUSDT        98804      0.15      0.01        0.00       5.7      16.4
+SAGAUSDT         124823      0.04      0.01        0.00      12.9       6.8
+SAPIENUSDT       322732      0.02      0.01        0.00      28.5       2.5
+SOONUSDT         145195      0.06      0.01        0.00      17.5       4.7
+SPACEUSDT        193798      0.04      0.02        0.00      27.5       2.6
+TACUSDT           80221      0.05      0.01        0.00      19.5       4.1
+TAUSDT           663100      0.25      0.43        0.00      25.6       2.9
+TUTUSDT          101562      0.06      0.02        0.00      12.5       7.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261109   (4.3G expanded)
+================================================================
+11277786 records over 10800.1 s (180.0 min)
+decoded: bookTicker 10037185   depth 517088   trades 723513
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+BTCUSDT              1      9.63      0.0573      2.23     100.0
+TACUSDT            372      2.99      0.1780      2.96      87.0
+HANAUSDT           810      0.59     -0.5412      1.02      86.5
+CFGUSDT            529      0.48     -0.3712      0.42      78.8
+SAGAUSDT           153      0.32     -0.1273     -0.67      91.0
+SAPIENUSDT         173      0.29     -0.1426      1.33      80.6
+ARCUSDT            432     -0.11     -0.4430      0.77      67.7
+DATAIPUSDT         211     -0.20     -0.2267      0.28      83.1
+SPACEUSDT          234     -0.25     -0.2552     -0.46      80.7
+POPCATUSDT         174     -0.36     -0.1992      0.46      78.5
+INITUSDT           775     -0.84     -1.0837     -0.86      89.5
+SOONUSDT           249     -1.38     -0.4226     -1.57      88.4
+TAUSDT            1459     -1.77     -2.6804     -0.92      88.7
+NEWTUSDT           342     -1.92     -0.6347      0.85      70.4
+ALLUSDT            132     -2.24     -0.2898      1.91      62.8
+TUTUSDT            229     -2.53     -0.4958     -0.66      89.4
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           17691      0.15      0.11        0.00       4.1      23.5
+ARCUSDT           77710      0.16      0.04        0.00       7.1      13.0
+BTCUSDT          196380      1.04      0.80        0.00       3.2      30.3
+CFGUSDT           48093      0.06      0.01        0.00       8.4      10.9
+DATAIPUSDT        13581      0.11      0.01        0.00       7.2      12.9
+HANAUSDT          47808      0.10      0.03        0.00      21.0       3.8
+INITUSDT          84378      0.11      0.36        0.00      33.2       2.0
+NEWTUSDT          30904      0.13      0.01        0.00       9.4       9.6
+POPCATUSDT        32659      0.29      0.01        0.00       3.2      30.5
+SAGAUSDT          39201      0.11      0.02        0.00       5.4      17.5
+SAPIENUSDT        90256      0.05      0.01        0.00      17.4       4.7
+SOONUSDT          43560      0.16      0.02        0.00       7.0      13.3
+SPACEUSDT         24594      0.10      0.02        0.00      20.5       3.9
+TACUSDT           27852      0.06      0.01        0.00      17.1       4.9
+TAUSDT           103715      0.26      0.40        0.00      15.5       5.5
+TUTUSDT           40740      0.16      0.01        0.00       6.4      14.5
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261110   (4.7G expanded)
+================================================================
+11217523 records over 14400.1 s (240.0 min)
+decoded: bookTicker 8496857   depth 672334   trades 2048332
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+TACUSDT            271      2.11      0.0136      3.19      88.6
+ALLUSDT             73      1.34     -0.0251      2.42      76.9
+HANAUSDT          1400      1.22     -0.4976      1.21      89.7
+NEWTUSDT           257      1.10     -0.1105      1.10      73.6
+TAUSDT            1059      1.02     -0.5001      1.06      82.6
+SOONUSDT           145      0.75     -0.0901     -0.32      85.1
+CFGUSDT            497      0.70     -0.2975      1.17      79.5
+TUTUSDT            174      0.40     -0.1347      0.25      91.5
+SPACEUSDT           87     -0.35     -0.1004     -0.14      82.3
+SAPIENUSDT         142     -0.36     -0.1531      1.43      71.3
+ARCUSDT            388     -0.36     -0.4483      0.82      71.9
+POPCATUSDT          80     -0.69     -0.1078      1.31      75.8
+SAGAUSDT            68     -0.78     -0.0911      0.29      94.5
+DATAIPUSDT         326     -0.98     -0.4849      0.63      87.7
+INITUSDT          1648     -1.70     -3.0398     -1.66      98.5
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           32982      0.08      0.06        0.00       4.7      20.4
+ARCUSDT           72492      0.09      0.02        0.00      10.7       8.4
+BTCUSDT          267459      0.42      0.50        0.00       4.1      23.4
+CFGUSDT           58805      0.03      0.00        0.00      10.4       8.6
+DATAIPUSDT        27951      0.07      0.01        0.00      13.5       6.4
+HANAUSDT          84222      0.17      0.02        0.00      17.7       4.7
+INITUSDT         189698      0.65      1.54        0.00      41.5       1.4
+NEWTUSDT          47026      0.06      0.02        0.00      12.5       7.0
+POPCATUSDT        34935      0.13      0.01        0.00       6.5      14.5
+SAGAUSDT          34880      0.07      0.01        0.00       5.8      16.3
+SAPIENUSDT        11300      0.08      0.04        0.00      20.6       3.9
+SOONUSDT          44893      0.14      0.01        0.00       6.0      15.5
+SPACEUSDT         35487      0.04      0.02        0.00      26.4       2.8
+TACUSDT           68252      0.24      0.01        0.00       2.4      41.1
+TAUSDT            79020      0.18      0.20        0.00      26.5       2.8
+TUTUSDT           47392      0.10      0.01        0.00       7.7      12.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261111   (4.7G expanded)
+================================================================
+13683757 records over 14400.1 s (240.0 min)
+decoded: bookTicker 9852784   depth 735295   trades 3095678
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+TACUSDT            415      3.54      0.3055      3.54      88.3
+SPACEUSDT          153      2.25      0.0176      0.75      78.9
+ALLUSDT             58      2.20      0.0062      1.55      66.3
+SOONUSDT           268      1.72     -0.0284      1.61      89.4
+DATAIPUSDT         305      1.11     -0.1360      1.74      90.2
+ARCUSDT            301      0.97     -0.1516      0.91      71.1
+CFGUSDT            465      0.96     -0.2241      0.86      79.4
+INITUSDT           831      0.74     -0.3558     -1.17      99.5
+TAUSDT             822      0.53     -0.5791     -0.17      87.7
+NEWTUSDT           424      0.03     -0.3943      1.45      67.2
+SAGAUSDT           108     -0.41     -0.1256      0.39      92.4
+SAPIENUSDT         131     -0.74     -0.1667      0.77      74.6
+HANAUSDT           926     -0.83     -1.2931     -0.34      92.7
+TUTUSDT            245     -0.91     -0.3463     -0.95      92.0
+POPCATUSDT          75     -5.31     -0.2636     -0.19      82.6
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           15060      0.20      0.09        0.00       1.8      53.9
+ARCUSDT           81133      0.15      0.02        0.00       6.3      14.9
+BTCUSDT          265532      0.48      0.47        0.00       4.8      19.7
+CFGUSDT           37598      0.03      0.01        0.00      16.5       5.1
+DATAIPUSDT        52265      0.20      0.01        0.00       7.4      12.5
+HANAUSDT          90971      0.01      0.03        0.00      42.4       1.4
+INITUSDT         176382      1.36      2.80        0.00      27.5       2.6
+NEWTUSDT          17849      0.12      0.02        0.00      13.7       6.3
+POPCATUSDT        37244      0.24      0.01        0.00       3.5      27.2
+SAGAUSDT          86497      0.25      0.01        0.00       1.2      82.6
+SAPIENUSDT        47913      0.05      0.02        0.00      15.5       5.4
+SOONUSDT          43442      0.10      0.01        0.00       8.4      10.9
+SPACEUSDT         16167      0.07      0.06        0.00      25.4       2.9
+TACUSDT           33151      0.06      0.01        0.00      23.0       3.4
+TAUSDT           136652      0.09      0.42        0.00      32.5       2.1
+TUTUSDT          115386      0.08      0.00        0.00       7.2      13.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261112   (4.4G expanded)
+================================================================
+12353645 records over 14400.1 s (240.0 min)
+decoded: bookTicker 9972840   depth 672509   trades 1708296
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+NEWTUSDT           536      1.84     -0.0421      1.28      62.5
+DATAIPUSDT         319      1.69     -0.0542      1.51      88.9
+SAGAUSDT           137      1.59     -0.0280      1.05      90.6
+SAPIENUSDT         259      1.53     -0.0584      1.59      70.8
+TUTUSDT            240      1.32     -0.0771      0.22      90.9
+SOONUSDT           319      1.29     -0.1161      1.04      81.8
+SPACEUSDT          351      1.02     -0.1670      2.01      76.4
+CFGUSDT            488      0.95     -0.2363      0.35      73.0
+TACUSDT            223      0.92     -0.1187      2.06      88.3
+POPCATUSDT          84      0.57     -0.0602      0.74      84.3
+ALLUSDT             90      0.06     -0.0883      2.29      62.3
+ARCUSDT            271     -0.05     -0.2759     -0.52      77.6
+TAUSDT             817     -0.69     -1.0797      0.23      81.6
+INITUSDT          3335     -1.07     -4.4278     -1.12      97.3
+HANAUSDT           687     -1.30     -1.1116     -0.28      89.3
+BTCUSDT              1    -40.68     -0.3151      6.07     100.0
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           16231      0.13      0.08        0.00       2.2      44.7
+ARCUSDT           43108      0.10      0.02        0.00       9.5       9.5
+BTCUSDT          265213      0.62      0.57        0.00       3.5      27.8
+CFGUSDT           41322      0.04      0.01        0.00       9.3       9.7
+DATAIPUSDT        36264      0.08      0.01        0.00      15.8       5.3
+HANAUSDT          59061      0.08      0.03        0.00      21.8       3.6
+INITUSDT         208229      0.56      1.05        0.00      37.3       1.7
+NEWTUSDT          21587      0.15      0.01        0.00      11.7       7.5
+POPCATUSDT        38114      0.21      0.01        0.00       4.4      21.7
+SAGAUSDT          91402      0.21      0.01        0.00       1.6      62.7
+SAPIENUSDT        54811      0.04      0.01        0.00      28.0       2.6
+SOONUSDT          39218      0.08      0.01        0.00      18.3       4.5
+SPACEUSDT         29808      0.12      0.05        0.00      18.0       4.6
+TACUSDT           25989      0.08      0.01        0.00       9.0      10.1
+TAUSDT            79354      0.12      0.25        0.00      19.2       4.2
+TUTUSDT          110308      0.11      0.00        0.00       5.8      16.2
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261113   (4.1G expanded)
+================================================================
+8111073 records over 7200.0 s (120.0 min)
+decoded: bookTicker 6880365   depth 379815   trades 850893
+ignored 0   decode errors 0   gaps over 5s: 0
+
+
+16 symbols, buffer 2.0, cancel per trade 6.0, fee 4.0 bps
+capture must clear 2.0 bps per fill
+
+symbol           fills   cap_bps    net USDT    adv_1s  blocked%
+----------------------------------------------------------------
+ALLUSDT             14      5.18      0.0227      0.91      69.6
+TACUSDT            116      1.84     -0.0096      1.08      86.6
+HANAUSDT           517      0.87     -0.2867      1.08      91.6
+ARCUSDT            170      0.54     -0.1201      0.43      74.8
+SPACEUSDT          125      0.24     -0.1066      1.25      77.6
+NEWTUSDT           185      0.20     -0.1569      1.12      57.9
+SOONUSDT           132      0.11     -0.1288      0.72      83.3
+TUTUSDT            154     -0.26     -0.1699      0.15      89.8
+CFGUSDT            179     -0.38     -0.2044      0.38      81.1
+INITUSDT          1966     -1.10     -2.9110     -1.38      96.0
+DATAIPUSDT         106     -1.85     -0.2033     -1.26      85.7
+SAGAUSDT            75     -2.09     -0.1516     -2.30      92.7
+TAUSDT             237     -2.50     -0.5042     -1.01      92.7
+SAPIENUSDT          60     -2.55     -0.1325      0.48      73.9
+POPCATUSDT          56     -2.94     -0.1368      0.25      83.6
+BTCUSDT              1     -7.97     -0.0705     -3.45     100.0
+
+a symbol is only interesting if capture clears the fee AND the
+fill count is large enough for the number to mean anything.
+
+queue drain by cancellation, lower bound (net of new orders)
+
+symbol          samples   touch/s    deep/s touch med/s   traded%   cxl/trd
+----------------------------------------------------------------------------
+ALLUSDT           13914      0.18      0.08        0.00       5.8      16.3
+ARCUSDT           35695      0.09      0.03        0.00      12.5       7.0
+BTCUSDT          129336      0.93      0.71        0.00       5.1      18.6
+CFGUSDT           24687      0.04      0.01        0.00       9.8       9.2
+DATAIPUSDT        13478      0.13      0.01        0.00       3.5      28.0
+HANAUSDT          62895      0.09      0.05        0.00      22.2       3.5
+INITUSDT         107994      0.42      0.71        0.00      29.7       2.4
+NEWTUSDT          15795      0.11      0.01        0.00      13.5       6.4
+POPCATUSDT        25333      0.26      0.01        0.00       3.7      26.2
+SAGAUSDT          44760      0.23      0.01        0.00       1.4      68.5
+SAPIENUSDT        31447      0.07      0.02        0.00      11.8       7.5
+SOONUSDT          28436      0.08      0.01        0.00      15.1       5.6
+SPACEUSDT         32463      0.08      0.04        0.00      14.3       6.0
+TACUSDT           13140      0.12      0.01        0.00       4.9      19.3
+TAUSDT            35337      0.32      0.31        0.00       5.7      16.4
+TUTUSDT           57702      0.18      0.00        0.00       5.0      19.0
+
+A median of zero means most intervals show no net decrease at all:
+orders arriving hide orders leaving, so touch/s is a floor far below
+the truth and should not be read as a rate.
+
+cxl/trd is the usable figure. It is what the simulator consumes, and
+the trades-only fill model assumed it was zero.
+
+================================================================
+day 20261114   (4.7G expanded)
+================================================================
+cannot read /tmp/tmp.Rhz3IAT75k/md-20261114-001158.mdlog (missing, or not an llt recording)
+/tmp/tmp.Rhz3IAT75k/md-20261114-001114.mdlog    11664 records  [TRUNCATED TAIL]
+
+cannot read /tmp/tmp.Rhz3IAT75k/md-20261114-001158.mdlog
+cannot read /tmp/tmp.Rhz3IAT75k/md-20261114-001158.mdlog
+
+written to /home/nikolakljestan/perday.txt
