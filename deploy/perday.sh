@@ -9,14 +9,14 @@
 # A day at a time because the capture compresses roughly ten to one: a fortnight
 # expands to several times the size of the disk it is stored on.
 #
-#   deploy/perday.sh [output.txt]
+#   deploy/perday.sh [output.txt]   (default: perday.txt in the repository root)
 
 set -uo pipefail
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO="${LLT_REPO:-$(dirname "$SCRIPT_DIR")}"
 DATA="${LLT_DATA_DIR:-$HOME/data}"
-OUT="${1:-$HOME/perday.txt}"
+OUT="${1:-$REPO/perday.txt}"
 CANCEL_PER_TRADE="${LLT_CANCEL_PER_TRADE:-6}"
 BUFFER_BPS="${LLT_BUFFER_BPS:-2}"
 
